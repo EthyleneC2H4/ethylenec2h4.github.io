@@ -48,10 +48,12 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--blue); outline
 a, summary { -webkit-tap-highlight-color: rgb(36 91 163 / 12%); }
 a .ext, .up { width: 1em; height: 1em; vertical-align: -.14em; margin-left: .24em; }
 h3 a { color: inherit; }
+.keep { white-space: nowrap; }
 h3 .ext { font-size: .83em; color: var(--quiet); vertical-align: -.04em; }
 h3 a:hover { color: var(--blue); text-decoration: none; }
 h3 a:hover .ext { color: currentColor; }
 .skip { position: fixed; left: 12px; top: -180px; padding: 8px 14px; z-index: 10; background: var(--paper); }
+.skip:not(:focus) { clip-path: inset(50%); }
 .skip:focus { top: 15px; }
 .wrap { max-width: 1070px; width: calc(100% - 104px); margin-inline: auto; }
 
@@ -250,7 +252,14 @@ footer a:last-child { margin-left: auto; }
   .work, .work:first-of-type { display: block; padding: 22px 0; }
   .work::after { content: ""; display: table; clear: both; }
   .preview { width: 93px; border-radius: 7px; float: right; margin: 2px 0 5px 14px; }
-  .work h3 { font-size: 18px; }
+  .work h3 { font-size: 18px; text-wrap: balance; }
+  #proof-archives .links, #llm .links {
+    display: grid;
+    grid-template-columns: max-content minmax(0,1fr);
+    gap: 0 22px;
+    justify-items: start;
+  }
+  #proof-archives .links a::before, #llm .links a::before { display: none; }
   .work p { font-size: 15px; line-height: 1.55; }
   .links { margin-top: 10px; }
   .links a { padding-block: 4px; }
