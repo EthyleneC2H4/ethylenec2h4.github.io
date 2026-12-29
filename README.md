@@ -38,7 +38,7 @@ When adding a record, keep the distinction between a complete proof, a reduction
 ## Figure sources
 
 - [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/273426) — three hypotheses in the A366724 reduction.
-- [LLM systems in 12 weeks](https://ethylenec2h4.github.io/LLM-Infra-12Weeks/) — weeks 1, 9 and 12 from the interactive course.
+- [Token to Cluster · 从词元到集群](https://ethylenec2h4.github.io/token-to-cluster/) — weeks 1, 9 and 12 from the interactive course.
 - [V2X cooperative perception](https://github.com/EthyleneC2H4/V2X-Cooperative-Perception) — a schematic of overlapping sensor views at an intersection.
 - [AgentLens](https://github.com/EthyleneC2H4/agent-lens/pull/1#issuecomment-5421281745) — passing trials for each of the five tasks, grouped by outcome.
 - [CodeYX](https://github.com/EthyleneC2H4/CodeYX#plan-a-change) — an illustrated planning session.
@@ -51,4 +51,4 @@ The layout draws inspiration from [Jon Barron’s homepage](https://jonbarron.in
 
 ## 中文维护说明
 
-在 `index.html` 里直接修改简介、学历、项目和贡献。证明索引位于 `proofs/index.html`，条目按来源和验证状态整理。课程交互版由 `LLM-Infra-12Weeks` 独立发布。项目缩略图放在 `assets/images/`，修改实验数字时请同步更新图片和替代文本。用上面的命令在本地预览，确认手机和桌面排版后推送到 `main` 即可发布。
+在 `index.html` 里直接修改简介、学历、项目和贡献。证明索引位于 `proofs/index.html`，条目按来源和验证状态整理。[《从词元到集群》](https://ethylenec2h4.github.io/token-to-cluster/)由 [token-to-cluster](https://github.com/EthyleneC2H4/token-to-cluster) 仓库独立发布。旧版课程入口保留跳转，方便读者继续使用原有书签。项目缩略图放在 `assets/images/`，修改实验数字时请同步更新图片和替代文本。用上面的命令在本地预览，确认手机和桌面排版后推送到 `main` 即可发布。

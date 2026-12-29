@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="224" viewBox="0 0 360 224" role="img" aria-labelledby="title desc">
-  <title id="title">LLM systems in 12 weeks</title>
+  <title id="title">Token to Cluster · 从词元到集群</title>
   <desc id="desc">Three stops along the course. Week 1 covers next-token prediction, week 9 studies the KV cache and week 12 tests a streaming service.</desc>
   <rect width="360" height="224" fill="#fcf1e5"/>
   <g fill="none" stroke="#d1b18a" stroke-width="3">
