@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="224" viewBox="0 0 360 224" role="img" aria-labelledby="title desc">
+  <title id="title">AgentLens · passing trials</title>
+  <desc id="desc">Each row is one task with eight trials, ordered by outcome. The baseline passes 4, 5, 5, 3 and 5 trials. The candidate passes none.</desc>
+  <rect width="360" height="224" fill="#eaf2fb"/>
+  <defs>
+    <g id="row">
+      <circle r="6.4"/><circle r="6.4" cx="17"/><circle r="6.4" cx="34"/><circle r="6.4" cx="51"/>
+      <circle r="6.4" cx="68"/><circle r="6.4" cx="85"/><circle r="6.4" cx="102"/><circle r="6.4" cx="119"/>
+    </g>
+    <g id="grid" fill="#c8d7e7">
+      <use href="#row"/><use href="#row" y="19"/><use href="#row" y="38"/><use href="#row" y="57"/><use href="#row" y="76"/>
+    </g>
+  </defs>
+  <path d="M180 28v168" stroke="#c6d6e8" stroke-width="2"/>
+  <use href="#grid" x="33" y="72"/><use href="#grid" x="208" y="72"/>
+  <path d="M33 72H96M33 91h80M33 110h80M33 129h46M33 148h80" fill="none" stroke="#3165b2" stroke-width="12.8" stroke-dasharray="0 17" stroke-linecap="round"/>
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle" font-size="21" font-weight="600" fill="#213956">
+    <text x="92" y="44">Baseline</text><text x="268" y="44">Candidate</text>
+    <g font-size="26" font-weight="700">
+      <text x="92" y="194" fill="#245ba3">22 / 40</text><text x="268" y="194" fill="#ac4934">0 / 40</text>
+    </g>
+  </g>
+</svg>

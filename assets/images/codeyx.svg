@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="224" viewBox="0 0 360 224" role="img" aria-labelledby="title desc">
+  <title id="title">CodeYX · plan mode</title>
+  <desc id="desc">A terminal illustration of the /plan command, reading source files and preparing a plan for review.</desc>
+  <rect width="360" height="224" fill="#1a293f"/>
+  <path d="M0 46H360" stroke="#374762" stroke-width="1.7"/>
+  <circle cx="27" cy="24" r="5.8" fill="#fa9181"/>
+  <circle cx="47" cy="24" r="5.8" fill="#f8ce76"/>
+  <circle cx="67" cy="24" r="5.8" fill="#7fd4ad"/>
+  <g font-family="Menlo, Consolas, monospace">
+    <text x="181" y="30" font-size="19" fill="#c4d0e5" text-anchor="middle">codeyx</text>
+    <path d="m27 72 10 9-10 9" fill="none" stroke="#72dac8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="52" y="89" font-size="25" fill="#f2f6ff"><tspan fill="#94c3ff">/plan</tspan> Add auth</text>
+    <path d="M32 110v35h12M32 117h12" fill="none" stroke="#71839e" stroke-width="2.8"/>
+    <text x="56" y="123" font-size="20" fill="#c2d3e7">Read routes.py</text>
+    <text x="56" y="152" font-size="20" fill="#c2d3e7">Read auth.py</text>
+    <path d="m25 183 6 6 12-14" fill="none" stroke="#77dac0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="56" y="191" font-size="21" fill="#81e1c6">Plan written</text>
+  </g>
+</svg>

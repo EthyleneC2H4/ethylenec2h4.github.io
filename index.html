@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yixi Wang (王艺羲) · C2H4</title>
+  <meta name="author" content="Yixi Wang">
+  <meta name="description" content="Yixi Wang (王艺羲), also known as C2H4. Projects in coding agents, agent evaluation, graph learning and formal proofs. National University of Singapore and Nanjing University.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://ethylenec2h4.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Yixi Wang">
+  <meta property="og:title" content="Yixi Wang (王艺羲) · C2H4">
+  <meta property="og:description" content="Coding agents, evaluation, graph learning and formal proofs. Selected projects and open-source contributions.">
+  <meta property="og:url" content="https://ethylenec2h4.github.io/">
+  <meta property="og:image" content="https://ethylenec2h4.github.io/assets/images/c2h4.jpg">
+  <meta property="og:image:alt" content="Yixi Wang’s GitHub avatar">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/icons/molecule.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Yixi Wang",
+      "alternateName": ["王艺羲", "C2H4", "EthyleneC2H4"],
+      "url": "https://ethylenec2h4.github.io/",
+      "image": "https://ethylenec2h4.github.io/assets/images/c2h4.jpg",
+      "sameAs": ["https://github.com/EthyleneC2H4"],
+      "alumniOf": [
+        {"@type":"CollegeOrUniversity","name":"National University of Singapore","url":"https://www.nus.edu.sg/"},
+        {"@type":"CollegeOrUniversity","name":"Nanjing University","url":"https://www.nju.edu.cn/en/"}
+      ],
+      "knowsAbout": ["AI agents", "Software engineering", "Graph neural networks", "Formal verification"]
+    }
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#about">Skip to content</a>
+
+  <svg class="icon-store" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="ext" viewBox="0 0 20 20">
+      <path d="M5 15 15 5M5.8 5H15v9.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="mark-github" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.09-.74.09-.74 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.31 1.23a11.46 11.46 0 0 1 6.02 0c2.3-1.55 3.31-1.23 3.31-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.32c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/>
+    </symbol>
+    <symbol id="up" viewBox="0 0 20 20">
+      <path d="M10 16V4m-5 5 5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="masthead">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="C2H4, back to the top">
+        <img src="assets/icons/molecule.svg" width="37" height="32" alt="">
+        <span>C<sub>2</sub>H<sub>4</sub></span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#open-source">Open source</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <aside class="profile" aria-label="Profile">
+      <img class="portrait" src="assets/images/c2h4.jpg" width="460" height="460" fetchpriority="high" alt="Yixi Wang’s illustrated GitHub avatar">
+      <div class="profile-text">
+        <h1>Yixi Wang<span lang="zh-Hans">王艺羲</span></h1>
+        <p class="handle"><svg aria-hidden="true"><use href="#mark-github"/></svg><a href="https://github.com/EthyleneC2H4" rel="me" aria-label="EthyleneC2H4 on GitHub">EthyleneC2H4<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></p>
+      </div>
+    </aside>
+
+    <main>
+      <section id="about" aria-labelledby="about-title" tabindex="-1">
+        <h2 id="about-title">About</h2>
+        <p>I build <a href="#codeyx">coding agents</a> and tools to <a href="#agent-lens">evaluate them</a>. I study what agents need to remember during long tasks and how to tell a regression from an unlucky run.</p>
+        <p>I also work on <a href="#heterodrivergnn">graph models for ranking cancer genes</a> and <a href="#opengoat">formal proofs in Lean</a>.</p>
+      </section>
+
+      <section id="education" aria-labelledby="edu-title">
+        <h2 id="edu-title">Education</h2>
+        <ul class="degrees">
+          <li>
+            <img src="assets/icons/nus.png" width="44" height="44" alt="">
+            <div>
+              <h3><a href="https://www.iss.nus.edu.sg/graduate-programmes/programme/detail/master-of-technology-in-artificial-intelligence-systems">National University of Singapore</a></h3>
+              <p>Master of Technology in Artificial Intelligence Systems</p>
+            </div>
+            <span class="period"><time datetime="2025">2025</time> – <time datetime="2026">2026</time></span>
+          </li>
+          <li>
+            <img src="assets/icons/nju.png" width="44" height="44" alt="">
+            <div>
+              <h3><a href="https://www.nju.edu.cn/en/">Nanjing University</a></h3>
+              <p>Bachelor of Engineering in Software Engineering</p>
+            </div>
+            <span class="period"><time datetime="2021">2021</time> – <time datetime="2025">2025</time></span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="projects" aria-labelledby="work-title">
+        <div class="section-head">
+          <h2 id="work-title">Selected projects</h2>
+          <a class="all" href="https://github.com/EthyleneC2H4?tab=repositories">All repositories<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a>
+        </div>
+
+        <article class="work" id="agent-lens">
+          <img class="preview" src="assets/images/agent-lens.svg" width="360" height="224" alt="Across five tasks, the baseline passed 22 of 40 trials and the deliberately degraded candidate passed none.">
+          <div class="work-copy">
+            <h3><a href="https://github.com/EthyleneC2H4/agent-lens">AgentLens<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p>AgentLens compares repeated runs of an AI agent. I used the same five regressions to show when CI should warn and when it should fail.</p>
+            <div class="links">
+              <a href="https://github.com/EthyleneC2H4/agent-lens/pull/1#issuecomment-5421281745">Observe · PR #1</a>
+              <a href="https://github.com/EthyleneC2H4/agent-lens/pull/2#issuecomment-5421282730">Block · PR #2</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" id="codeyx">
+          <img class="preview" src="assets/images/codeyx.svg" width="360" height="224" alt="A terminal session showing the planning mode of CodeYX.">
+          <div class="work-copy">
+            <h3><a href="https://github.com/EthyleneC2H4/CodeYX">CodeYX<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p>A Python coding agent for the terminal. Review its plan before deciding which file edits and shell commands to allow.</p>
+            <div class="links">
+              <a href="https://github.com/EthyleneC2H4/CodeYX/blob/main/docs/guide.md">User guide</a>
+              <a href="https://github.com/EthyleneC2H4/CodeYX/blob/main/codeyx/permissions/modes.py">Permission rules</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" id="heterodrivergnn">
+          <img class="preview" loading="lazy" src="assets/images/graph.svg" width="360" height="224" alt="Illustration of connected nodes across layers of a graph.">
+          <div class="work-copy">
+            <h3><a href="https://github.com/EthyleneC2H4/HeteroDriverGNN">HeteroDriverGNN<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p>How does a learned gate change cancer gene rankings? I compared models across six protein interaction networks using matched data splits.</p>
+            <div class="links">
+              <a href="https://github.com/EthyleneC2H4/HeteroDriverGNN#repeated-evaluation">Results</a>
+              <a href="https://github.com/EthyleneC2H4/HeteroDriverGNN/tree/main/results/repeated">Reproduction guide</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" id="opengoat">
+          <img class="preview" loading="lazy" src="assets/images/lean.svg" width="360" height="224" alt="A supporting bound from the circuit-counting proof, n squared is at most two to the power n for n at least four.">
+          <div class="work-copy">
+            <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs">OpenGoat proofs<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p>A collection of 29 verified Lean proofs for individual problems in OpenGoat’s P vs NP project. Each proof has a walkthrough in English and Chinese.</p>
+            <div class="links">
+              <a href="https://github.com/EthyleneC2H4/opengoat-proofs#proposition-index">Proof index</a>
+              <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/README.zh-CN.md" lang="zh-Hans">中文说明</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" id="bluecode">
+          <img class="preview" loading="lazy" src="assets/images/bluecode.svg" width="360" height="224" alt="The combined configuration used 41.87% fewer input tokens than the uncompressed baseline in offline replay.">
+          <div class="work-copy">
+            <h3><a href="https://github.com/EthyleneC2H4/Bluecode">BlueCode<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p>An OpenCode plugin that compresses tool output and retrieves earlier context. Together, these features cut input tokens by 41.87% in an offline replay of 11 examples.</p>
+            <div class="links">
+              <a href="https://github.com/EthyleneC2H4/Bluecode/blob/main/docs/architecture.md">Architecture</a>
+              <a href="https://github.com/EthyleneC2H4/Bluecode/blob/main/docs/headroom-retention.md">Replay study</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" id="transformer">
+          <img class="preview" loading="lazy" src="assets/images/training.svg" width="360" height="224" alt="Training loss falls while validation loss rises after the lowest recorded value at step 200.">
+          <div class="work-copy">
+            <h3><a href="https://github.com/EthyleneC2H4/transformer-from-scratch-zh">Transformers from Scratch<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p>A PyTorch course in Chinese. Implement attention from scratch, then train a small language model on Tang poetry and see when it starts to overfit.</p>
+            <div class="links">
+              <a href="https://github.com/EthyleneC2H4/transformer-from-scratch-zh/tree/main/chapters/ch01_vanilla">Chapter 1</a>
+              <a href="https://github.com/EthyleneC2H4/transformer-from-scratch-zh/tree/main/chapters/ch03_mini_gpt">Mini-GPT lab</a>
+            </div>
+          </div>
+        </article>
+
+        <details class="more">
+          <summary>More projects <span aria-hidden="true"></span></summary>
+          <ul>
+            <li><a href="https://github.com/EthyleneC2H4/datasage">DataSage</a><span>Trace each number in an answer back to its calculation.</span></li>
+            <li><a href="https://github.com/EthyleneC2H4/a11ypilot">A11yPilot</a><span>Compare how browser agents retain and retrieve earlier observations.</span></li>
+            <li><a href="https://github.com/EthyleneC2H4/sqlwhisper">sqlwhisper</a><span>Turn questions into validated read-only SQLite queries.</span></li>
+            <li><a href="https://github.com/EthyleneC2H4/Cortex">Cortex</a><span>Search local documents and check report citations.</span></li>
+            <li><a href="https://github.com/EthyleneC2H4/oncall-python">OnCall</a><span>Investigate alerts using runbooks, logs and metrics.</span></li>
+            <li><a href="https://github.com/EthyleneC2H4/RepoLens-Agent">RepoLens</a><span>Generate a codebase report with links to the source files.</span></li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="open-source" aria-labelledby="oss-title">
+        <h2 id="oss-title">Open-source contributions</h2>
+        <article class="contribution">
+          <div class="entry-head">
+            <h3><a href="https://github.com/lefttosolve2/open-math-agents">Open Math Agents<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <time class="period" datetime="2026-12">Dec 2026</time>
+          </div>
+          <p>I contributed three merged pull requests on integer sequences in Lean. One checks four-number windows up to 100,000.</p>
+          <div class="links">
+            <a href="https://github.com/lefttosolve2/open-math-agents/pull/258289">A165660 · Proof</a>
+            <a href="https://github.com/lefttosolve2/open-math-agents/pull/273426">A366724 · Reduction</a>
+            <a href="https://github.com/lefttosolve2/open-math-agents/pull/189418">A258661 · Finite check</a>
+          </div>
+        </article>
+        <article class="contribution">
+          <div class="entry-head">
+            <h3><a href="https://github.com/meng2180/V2X-Cooperative-Perception">V2X Cooperative Perception<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <time class="period" datetime="2025-06">Jun 2025</time>
+          </div>
+          <p>I added two inference scripts for cooperative perception experiments and set up the dataset directories for OPV2V, OPV2V Hetero and V2XSET.</p>
+          <div class="links">
+            <a href="https://github.com/meng2180/V2X-Cooperative-Perception/pull/2">Inference · PR #2</a>
+            <a href="https://github.com/meng2180/V2X-Cooperative-Perception/pull/3">Datasets · PR #3</a>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <footer class="wrap">
+    <span>© 2026 Yixi Wang</span>
+    <a href="https://github.com/EthyleneC2H4/ethylenec2h4.github.io">Site source</a>
+    <a href="#top">Back to top<svg class="up" aria-hidden="true"><use href="#up"/></svg></a>
+  </footer>
+</body>
+</html>

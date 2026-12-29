@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="224" viewBox="0 0 360 224" role="img" aria-labelledby="title desc">
+  <title id="title">HeteroDriverGNN · network layers</title>
+  <desc id="desc">An illustration of the same genes linked by different interactions in different networks.</desc>
+  <rect width="360" height="224" fill="#e7f3f1"/>
+  <defs>
+    <path id="plane" d="M34 55 159 10l166 34-125 46Z"/>
+    <g id="nodes" stroke="#fff" stroke-width="3">
+      <circle cx="80" cy="53" r="8.5"/><circle cx="154" cy="29" r="8.5"/><circle cx="180" cy="52" r="9.5" fill="#d67751"/>
+      <circle cx="206" cy="74" r="8.5"/><circle cx="274" cy="46" r="8.5"/>
+    </g>
+  </defs>
+  <g stroke-width="2.2" stroke-linejoin="round" transform="translate(0 7)">
+    <g transform="translate(0 120)">
+      <use href="#plane" fill="#c3d9ef" stroke="#92b5ce"/>
+      <path d="M80 53 154 29 180 52 206 74 274 46 180 52 80 53" fill="none" stroke="#456d9e" stroke-width="3.3"/>
+      <use href="#nodes" fill="#315a92"/>
+    </g>
+    <g transform="translate(0 60)">
+      <use href="#plane" fill="#c4e6dd" stroke="#75baad"/>
+      <path d="M80 53 154 29 274 46 206 74 80 53 180 52 274 46M154 29 180 52" fill="none" stroke="#3b8a7a" stroke-width="3.3"/>
+      <use href="#nodes" fill="#237d70"/>
+    </g>
+    <g>
+      <use href="#plane" fill="#fefefe" stroke="#8baeb9"/>
+      <path d="M80 53 154 29 180 52 206 74 80 53 180 52 274 46 154 29" fill="none" stroke="#366078" stroke-width="3.3"/>
+      <use href="#nodes" fill="#285870"/>
+    </g>
+    <path d="M80 61v104M274 54v104M206 82v104" fill="none" stroke="#46748f" stroke-dasharray="5 6" opacity=".72"/>
+    <path d="M180 62v100" fill="none" stroke="#b55532" stroke-width="3" stroke-dasharray="5 6"/>
+  </g>
+</svg>

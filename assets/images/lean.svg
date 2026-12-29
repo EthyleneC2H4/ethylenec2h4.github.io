@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="224" viewBox="0 0 360 224" role="img" aria-labelledby="title desc">
+  <title id="title">An inequality from a Lean proof</title>
+  <desc id="desc">For every natural number n at least four, n squared is at most two to the power n. This is a lemma in the circuit-counting bound.</desc>
+  <rect width="360" height="224" fill="#f2effb"/>
+  <defs>
+    <pattern id="graph-paper" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0H24" fill="none" stroke="#ded9f0" stroke-width="1.7"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="224" fill="url(#graph-paper)"/>
+  <g fill="#493774" font-family="Georgia, 'Times New Roman', serif">
+    <text x="179" y="64" text-anchor="middle" font-size="34" font-style="italic">n ≥ <tspan font-style="normal">4</tspan></text>
+    <path d="M77 79h206" stroke="#7464a6" stroke-width="3"/>
+    <text x="86" y="143" font-size="67" font-style="italic">n</text><text x="122" y="111" font-size="35">2</text>
+    <text x="157" y="140" font-size="55">≤</text>
+    <text x="215" y="143" font-size="67">2</text><text x="250" y="111" font-size="36" font-style="italic">n</text>
+  </g>
+  <g transform="translate(115 182)">
+    <circle r="14" cx="14" fill="#447e71"/>
+    <path d="m7 0 5 5 9-10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="40" y="8" fill="#443866" font-family="Menlo, Consolas, monospace" font-size="24">Lean 4</text>
+  </g>
+</svg>

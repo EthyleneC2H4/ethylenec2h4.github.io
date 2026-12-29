@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="224" viewBox="0 0 360 224" role="img" aria-labelledby="title desc">
+  <title id="title">BlueCode · cumulative input tokens</title>
+  <desc id="desc">In 11 offline fixtures, the original run used 582,501 input tokens, RTK used 464,781, layered memory used 391,029 and the combination used 338,584.</desc>
+  <rect width="360" height="224" fill="#e8f2f8"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1d445e">
+    <text x="24" y="39" font-weight="700">Input tokens</text>
+    <text x="336" y="39" font-weight="700" text-anchor="end" fill="#166d61">−41.87%</text>
+    <g text-anchor="end" font-size="19">
+      <text x="93" y="83">Original</text><text x="93" y="119">RTK</text>
+      <text x="93" y="155">Layered</text><text x="93" y="191" font-weight="700">Both</text>
+    </g>
+  </g>
+  <g transform="translate(107 61)">
+    <rect width="228" height="27" rx="4" fill="#7897bc"/>
+    <rect y="36" width="181.93" height="27" rx="4" fill="#4878b3"/>
+    <rect y="72" width="153.05" height="27" rx="4" fill="#265e9f"/>
+    <rect y="108" width="132.53" height="27" rx="4" fill="#217f71"/>
+  </g>
+</svg>
