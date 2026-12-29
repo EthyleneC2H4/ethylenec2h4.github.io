@@ -191,6 +191,24 @@ main section + section { margin-top: 43px; }
 .contribution { margin-top: 21px; }
 .contribution + .contribution { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 23px; }
 .entry-head h3 { font-size: 18px; }
+.contribution > p, .split-note p {
+  font-size: 15px;
+  line-height: 1.62;
+  margin-top: 10px;
+}
+.contribution > p a, .library section > p a {
+  text-decoration: underline;
+  text-decoration-color: #acc4e1;
+  text-decoration-thickness: 1px;
+}
+.contribution > p a:hover, .library section > p a:hover { text-decoration-color: currentColor; }
+.contribution > .links { margin-top: 10px; }
+.contribution .pulls + p { margin-top: 12px; }
+.archive .sources { margin: -3px 0 18px; }
+.split-note { border-left: 3px solid #aac6df; margin-top: 24px; padding-left: 18px; }
+.split-note h3 { font-size: 17px; }
+.split-note p { margin-top: 5px; }
+.split-note .links { margin-top: 6px; }
 footer {
   border-top: 1px solid var(--line);
   display: flex;
@@ -264,6 +282,9 @@ footer a:last-child { margin-left: auto; }
   .links { margin-top: 10px; }
   .links a { padding-block: 4px; }
   .entry-head { gap: 4px 14px; }
+  .contribution > .links { gap: 1px 18px; margin-top: 7px; }
+  .contribution > .links a::before { display: none; }
+  .split-note { padding-left: 13px; }
   .entry-head h3 { font-size: 17px; }
   .entry-head .period { font-size: 13px; }
   .more li { grid-template-columns: 1fr; gap: 1px; }

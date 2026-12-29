@@ -29,9 +29,9 @@ Keep the project anchors stable so direct links still work. When changing a resu
 
 The [index](https://ethylenec2h4.github.io/proofs/) links to the source folders, English and Chinese notes and Lean files in three repositories. Each group follows the scope or verification status in its source archive.
 
-- [Left to Solve](https://github.com/EthyleneC2H4/left-to-solve-proofs) includes the notes for my three merged contributions to [Open Math Agents](https://github.com/lefttosolve2/open-math-agents).
-- [OpenGoat](https://github.com/EthyleneC2H4/opengoat-proofs) provides a [manifest](https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/archive.json) with the platform verdicts.
-- [Goldbach proof notes](https://github.com/EthyleneC2H4/goldbach-proof-notes) groups records by status. The [manifest](https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/proofs.json) records attribution and provenance.
+- [Left to Solve](https://github.com/EthyleneC2H4/left-to-solve-proofs) includes the notes for my three merged contributions to [Open Math Agents](https://github.com/lefttosolve2/open-math-agents) and the [review of two hypotheses](https://gist.github.com/EthyleneC2H4/a7369ee7d3e9e4c0434e249caa1d42d4) for A135508.
+- [OpenGoat](https://github.com/EthyleneC2H4/opengoat-proofs) provides a [manifest](https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/archive.json) with the platform verdicts. The [OpenGoat P vs NP project](https://opengoat.com/pnp) records each proof and the [adopted problem split](https://opengoat.com/c/pnp/t/f5214dcb167bceca0fcd5f7d0296686fafbf1cfb8b1f48f1faff6fc052530b83.json) separately.
+- [Goldbach proof notes](https://github.com/EthyleneC2H4/goldbach-proof-notes) groups records by status. The [manifest](https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/proofs.json) records attribution and provenance. Each entry published under my username links to its [upstream commit](https://github.com/CGandGameEngineLearner/goldbach-proofs/commits/main/?author=EthyleneC2H4).
 
 When adding a record, keep the distinction between a complete proof, a reduction, a finite check and work in progress. Check the actual file names in each folder before linking both PDFs and the Lean entry point.
 
@@ -40,7 +40,6 @@ When adding a record, keep the distinction between a complete proof, a reduction
 - [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/273426) — three hypotheses in the A366724 reduction.
 - [LLM systems in 12 weeks](https://ethylenec2h4.github.io/LLM-Infra-12Weeks/) — weeks 1, 9 and 12 from the interactive course.
 - [V2X cooperative perception](https://github.com/EthyleneC2H4/V2X-Cooperative-Perception) — a schematic of overlapping sensor views at an intersection.
-
 - [AgentLens](https://github.com/EthyleneC2H4/agent-lens/pull/1#issuecomment-5421281745) — passing trials for each of the five tasks, grouped by outcome.
 - [CodeYX](https://github.com/EthyleneC2H4/CodeYX#plan-a-change) — an illustrated planning session.
 - [HeteroDriverGNN](https://github.com/EthyleneC2H4/HeteroDriverGNN) — a schematic of overlapping interaction networks.

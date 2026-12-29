@@ -80,8 +80,8 @@
     <main>
       <section id="about" aria-labelledby="about-title" tabindex="-1">
         <h2 id="about-title">About</h2>
-        <p>I contribute to <a href="#open-math-agents">Open Math Agents</a> and write <a href="proofs/">Lean proofs</a> with notes in English and Chinese. I also build <a href="#bluecode">BlueCode</a> to help coding agents retrieve earlier tool results.</p>
-        <p>I also study <a href="#heterodrivergnn">graph learning</a> and <a href="#v2x">V2X perception</a>, and share a <a href="#llm">12-week guide to LLM systems</a>.</p>
+        <p>I contribute <a href="proofs/">Lean proofs</a> to <a href="#open-math-contributions">Open Math Agents</a>, <a href="#opengoat-contributions">OpenGoat</a> and <a href="#goldbach-contributions">Goldbach Proofs</a>. I also build <a href="#bluecode">BlueCode</a> to help coding agents retrieve earlier tool results.</p>
+        <p>I study <a href="#heterodrivergnn">graph learning</a> and <a href="#v2x">V2X perception</a>, and share a <a href="#llm">12-week guide to LLM systems</a>.</p>
       </section>
 
       <section id="education" aria-labelledby="edu-title">
@@ -119,7 +119,7 @@
             <p>I worked on three integer sequences in Lean 4. The merged contributions include a proof about prime remainders, a reduction and a finite check.</p>
             <div class="links">
               <a href="proofs/#open-math-agents">My three contributions</a>
-              <a href="#open-source">Merged PRs</a>
+              <a href="#open-math-contributions">Merged PRs</a>
             </div>
           </div>
         </article>
@@ -153,7 +153,7 @@
           <img class="preview" loading="lazy" src="assets/images/lean.svg" width="360" height="224" alt="A lemma in the circuit-counting proof. For n at least four, n squared is at most two to the power n.">
           <div class="work-copy">
             <h3><a href="proofs/">Lean proof archives<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
-            <p>Explore Lean files and bilingual notes from three repositories. The index groups published results, local checks and open questions separately.</p>
+            <p>Explore Lean proofs and bilingual notes in three archives. The index links to upstream commits, review discussions and verification records.</p>
             <div class="links">
               <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs">Left to Solve</a>
               <a id="opengoat" href="https://github.com/EthyleneC2H4/opengoat-proofs">OpenGoat</a>
@@ -207,18 +207,50 @@
 
       <section id="open-source" aria-labelledby="oss-title">
         <h2 id="oss-title">Open-source contributions</h2>
-        <article class="contribution">
+        <article class="contribution" id="open-math-contributions">
           <div class="entry-head">
             <h3><a href="https://github.com/lefttosolve2/open-math-agents">Open Math Agents<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
             <time class="period" datetime="2026-12">Dec 2026</time>
           </div>
-          <ul class="pulls">
-            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/258289">#258289</a><span>Proved the prime-remainder result for A165660 in Lean.</span></li>
+          <ul class="pulls" aria-label="Merged pull requests">
+            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/258289">#258289</a><span>Proved the conjectured bounds on the ratio in A165660.</span></li>
             <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/273426">#273426</a><span>Reduced A366724 to three statements about arithmetic progressions.</span></li>
             <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/189418">#189418</a><span>Checked four-number windows for A258661 through 100,000.</span></li>
           </ul>
+          <p>I reported counterexamples to two assumptions in a proposed reduction for A135508 at <a class="keep" href="https://github.com/lefttosolve2/open-math-agents/issues/181059"><i>m</i> = 9</a> and <a class="keep" href="https://github.com/lefttosolve2/open-math-agents/issues/186368"><i>m</i> = 27</a>.</p>
+          <div class="links">
+            <a href="proofs/#left-to-solve">Left to Solve notes</a>
+            <a href="https://gist.github.com/EthyleneC2H4/a7369ee7d3e9e4c0434e249caa1d42d4">Lean counterexamples</a>
+          </div>
         </article>
-        <article class="contribution">
+
+        <article class="contribution" id="opengoat-contributions">
+          <div class="entry-head">
+            <h3><a href="https://opengoat.com/pnp">OpenGoat · P vs NP<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <time class="period" datetime="2026-12">Dec 2026</time>
+          </div>
+          <p>OpenGoat verified 29 of my Lean proofs for individual propositions, from circuit counting to matrix multiplication. The project also adopted my <a href="proofs/#chordal-deletion">split of a chordal vertex deletion problem</a> into two subproblems.</p>
+          <div class="links">
+            <a href="proofs/#opengoat">29 proofs</a>
+            <a href="https://opengoat.com/c/pnp/t/f5214dcb167bceca0fcd5f7d0296686fafbf1cfb8b1f48f1faff6fc052530b83.json">Split record</a>
+            <a href="https://github.com/open-goat/pequalnp-proofs">Project code</a>
+          </div>
+        </article>
+
+        <article class="contribution" id="goldbach-contributions">
+          <div class="entry-head">
+            <h3><a href="https://github.com/CGandGameEngineLearner/goldbach-proofs">Goldbach Proofs<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <time class="period" datetime="2026-12">Dec 2026</time>
+          </div>
+          <p>The project published nine of my Lean proofs. They include a <a href="https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/86432d5b7057ce23683fa112d8c9314f71b8c4e9">finite search for a case of the lonely runner problem</a>, a <a href="https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/3f5a99b61b559e661d4aadf54bf96bbf4de151e9">Sidon set bound for Erdős #1191</a> and a <a href="https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/cedfa86efc157e8822a849d9c644c49088dcf535">criterion for Goldbach representations</a>.</p>
+          <div class="links">
+            <a href="https://github.com/CGandGameEngineLearner/goldbach-proofs/commits/main/?author=EthyleneC2H4">9 commits</a>
+            <a href="proofs/#goldbach">Bilingual notes</a>
+            <a href="https://www.goldbach.tech/">Project site</a>
+          </div>
+        </article>
+
+        <article class="contribution" id="v2x-contributions">
           <div class="entry-head">
             <h3><a href="https://github.com/meng2180/V2X-Cooperative-Perception">V2X Cooperative <span class="keep">Perception<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></span></a></h3>
             <time class="period" datetime="2025-06">Jun 2025</time>
