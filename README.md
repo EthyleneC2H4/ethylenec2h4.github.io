@@ -1,8 +1,8 @@
 # Yixi Wang · C2H4
 
-[**ethylenec2h4.github.io**](https://ethylenec2h4.github.io/) · [Education](https://ethylenec2h4.github.io/#education) · [Projects](https://ethylenec2h4.github.io/#projects) · [Open source](https://ethylenec2h4.github.io/#open-source)
+[**ethylenec2h4.github.io**](https://ethylenec2h4.github.io/) · [Education](https://ethylenec2h4.github.io/#education) · [Projects](https://ethylenec2h4.github.io/#projects) · [Proof index](https://ethylenec2h4.github.io/proofs/) · [Open source](https://ethylenec2h4.github.io/#open-source)
 
-My personal homepage. It brings together my work on coding agents, evaluation, graph learning and formal proofs. The page uses static HTML, CSS and local images.
+My personal homepage brings together formal mathematics, language model systems, graph learning and V2X cooperative perception. Both pages use static HTML, CSS and local images.
 
 ## Local preview
 
@@ -17,6 +17,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 | Change | File |
 | --- | --- |
 | Introduction, education, project order, contributions and search metadata | [index.html](index.html) |
+| Lean contributions and bilingual archive entries | [proofs/index.html](proofs/index.html) |
 | Layout, typography, breakpoints and print styles | [assets/css/style.css](assets/css/style.css) |
 | Avatar and project illustrations | [assets/images](assets/images/) |
 | Site mark and university icons | [assets/icons](assets/icons/) |
@@ -24,7 +25,21 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Keep the project anchors stable so direct links still work. When changing a result, update both the SVG and the image description. GitHub Pages publishes the root of `main`. The empty [.nojekyll](.nojekyll) file keeps the site static.
 
+## Proof index
+
+The [index](https://ethylenec2h4.github.io/proofs/) links to the source folders, English and Chinese notes and Lean files in three repositories. Each group follows the scope or verification status in its source archive.
+
+- [Left to Solve](https://github.com/EthyleneC2H4/left-to-solve-proofs) includes the notes for my three merged contributions to [Open Math Agents](https://github.com/lefttosolve2/open-math-agents).
+- [OpenGoat](https://github.com/EthyleneC2H4/opengoat-proofs) provides a [manifest](https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/archive.json) with the platform verdicts.
+- [Goldbach proof notes](https://github.com/EthyleneC2H4/goldbach-proof-notes) groups records by status. The [manifest](https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/proofs.json) records attribution and provenance.
+
+When adding a record, keep the distinction between a complete proof, a reduction, a finite check and work in progress. Check the actual file names in each folder before linking both PDFs and the Lean entry point.
+
 ## Figure sources
+
+- [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/273426) — three hypotheses in the A366724 reduction.
+- [LLM systems in 12 weeks](https://ethylenec2h4.github.io/LLM-Infra-12Weeks/) — weeks 1, 9 and 12 from the interactive course.
+- [V2X cooperative perception](https://github.com/EthyleneC2H4/V2X-Cooperative-Perception) — a schematic of overlapping sensor views at an intersection.
 
 - [AgentLens](https://github.com/EthyleneC2H4/agent-lens/pull/1#issuecomment-5421281745) — passing trials for each of the five tasks, grouped by outcome.
 - [CodeYX](https://github.com/EthyleneC2H4/CodeYX#plan-a-change) — an illustrated planning session.
@@ -37,4 +52,4 @@ The layout draws inspiration from [Jon Barron’s homepage](https://jonbarron.in
 
 ## 中文维护说明
 
-在 `index.html` 里直接修改简介、学历、项目和贡献。项目缩略图放在 `assets/images/`，修改实验数字时请同步更新图片和替代文本。用上面的命令在本地预览，确认手机和桌面排版后推送到 `main` 即可发布。
+在 `index.html` 里直接修改简介、学历、项目和贡献。证明索引位于 `proofs/index.html`，条目按来源和验证状态整理。课程交互版由 `LLM-Infra-12Weeks` 独立发布。项目缩略图放在 `assets/images/`，修改实验数字时请同步更新图片和替代文本。用上面的命令在本地预览，确认手机和桌面排版后推送到 `main` 即可发布。

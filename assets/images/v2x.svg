@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="224" viewBox="0 0 360 224" role="img" aria-labelledby="title desc">
+  <title id="title">V2X · cooperative perception</title>
+  <desc id="desc">Illustration of two connected vehicles with overlapping sensing regions at an intersection.</desc>
+  <rect width="360" height="224" fill="#e6f1ed"/>
+  <defs>
+    <g id="car">
+      <rect x="-14" y="-25" width="28" height="50" rx="7" stroke="#fff" stroke-width="2"/>
+      <path d="M-11-12q11-5 22 0l-3 9H-8ZM-10 17q10 3 20 0l-2-6H-8Z" fill="#203c57"/>
+      <path d="M-11-19h5m12 0h5" stroke="#ffefd1" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <path d="M0 56H105Q118 56 118 43V0H240V43Q240 56 253 56H360V156H253Q240 156 240 169V224H118V169Q118 156 105 156H0Z" fill="#c6d4de" stroke="#b0c3d0" stroke-width="3"/>
+  <path d="M0 106H111M251 106H360M179 0V44M179 171V224" fill="none" stroke="white" stroke-width="3.5" stroke-dasharray="17 12"/>
+  <path d="M109 66v31M249 115v31M189 165h41M127 45h42" fill="none" stroke="white" stroke-width="5"/>
+  <path d="M67 130 187 49Q230 105 197 178Z" fill="#578bc8" opacity=".31"/>
+  <path d="M208 185 124 94Q171 40 249 58Z" fill="#dfa255" opacity=".4"/>
+  <path d="M66 130 187 49Q230 105 197 178ZM208 185 124 94Q171 40 249 58Z" fill="none" stroke="#fff" stroke-width="2.5"/>
+  <path d="M71 134q48 68 133 51" fill="none" stroke="#236a80" stroke-width="3.6" stroke-dasharray="7 7"/>
+  <path d="M116 138q18-18 36 0m-29 7q11-11 22 0" fill="none" stroke="#194967" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="134" cy="152" r="3.7" fill="#194967"/>
+  <use href="#car" transform="translate(67 130) rotate(90)" fill="#2769ac"/>
+  <use href="#car" transform="translate(208 185)" fill="#b45937"/>
+  <use href="#car" transform="translate(293 81) rotate(-90)" fill="#508b88"/>
+  <rect x="142" y="70" width="51" height="35" rx="5" stroke="#277467" stroke-dasharray="7 4" stroke-width="3" fill="none"/>
+  <use href="#car" transform="translate(167 87) rotate(-90) scale(.76)" fill="#277467"/>
+</svg>

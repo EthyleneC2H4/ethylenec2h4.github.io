@@ -1,0 +1,1454 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean proofs and notes · Yixi Wang (王艺羲)</title>
+  <meta name="description" content="Yixi Wang’s Lean contributions to Open Math Agents and bilingual proof notes for Left to Solve, OpenGoat and Goldbach.">
+  <meta name="author" content="Yixi Wang">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://ethylenec2h4.github.io/proofs/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yixi Wang">
+  <meta property="og:title" content="Lean proofs and notes · Yixi Wang">
+  <meta property="og:description" content="Formal mathematics in Lean with source code, verification records and notes in English and Chinese.">
+  <meta property="og:url" content="https://ethylenec2h4.github.io/proofs/">
+  <meta property="og:image" content="https://ethylenec2h4.github.io/assets/images/c2h4.jpg">
+  <link rel="icon" href="../assets/icons/molecule.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body id="top">
+  <a href="#catalogue" class="skip">Skip to proofs</a>
+
+  <svg class="icon-store" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="ext" viewBox="0 0 20 20">
+      <path d="M5 15 15 5M5.8 5H15v9.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="up" viewBox="0 0 20 20">
+      <path d="M10 16V4m-5 5 5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="masthead">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../" aria-label="C2H4 homepage">
+        <img src="../assets/icons/molecule.svg" width="37" height="32" alt="">
+        <span>C<sub>2</sub>H<sub>4</sub></span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="../#about">About</a>
+        <a href="../#education">Education</a>
+        <a href="../#projects">Projects</a>
+        <a href="#top" aria-current="page">Proofs</a>
+        <a href="../#open-source">Open source</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap layout library">
+    <aside class="contents" aria-label="Proof index">
+      <a class="byline" href="../">Yixi Wang <span lang="zh-Hans">王艺羲</span></a>
+      <a class="projects-back" href="../#projects">← All projects</a>
+      <ol>
+        <li><a href="#open-math-agents">Open Math Agents <span>3</span></a></li>
+        <li><a href="#left-to-solve">Left to Solve <span>16</span></a></li>
+        <li><a href="#opengoat">OpenGoat <span>29</span></a></li>
+        <li><a href="#goldbach">Goldbach proof notes <span>87</span></a></li>
+      </ol>
+    </aside>
+    <main id="catalogue" tabindex="-1">
+      <h1>Lean proofs and notes</h1>
+      <p class="lead">This index connects my Lean 4 contributions to the code and bilingual notes behind them. Open a group to browse the entries, then select a title to see its files.</p>
+
+      <section id="open-math-agents" aria-labelledby="oma-title">
+        <h2 id="oma-title"><a href="https://github.com/lefttosolve2/open-math-agents">Open Math Agents<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h2>
+        <p>Three merged pull requests on integer sequences, with links to the exact Lean files that were merged.</p>
+        <ol class="entries oma">
+          <li id="a165660">
+            <span class="sequence">A165660 <span>Proof</span></span>
+            <h3><a href="https://github.com/lefttosolve2/open-math-agents/pull/258289">A bound on prime remainders<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p class="translation" lang="zh-Hans">素数余数的比值界</p>
+            <p>The proof combines finite checks with two bounds on Chebyshev’s theta function.</p>
+            <div class="links">
+              <a href="https://github.com/lefttosolve2/open-math-agents/blob/bae1759cc2dd4f2aa409e83842ca12c3b1a046d9/proofs/oeis-a165660.lean" aria-label="A165660 Lean source">Lean source</a>
+              <a href="https://github.com/lefttosolve2/open-math-agents/pull/258289">PR #258289</a>
+              <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a165660" aria-label="Bilingual notes for A165660">Bilingual notes</a>
+            </div>
+          </li>
+          <li id="a366724">
+            <span class="sequence">A366724 <span>Reduction</span></span>
+            <h3><a href="https://github.com/lefttosolve2/open-math-agents/pull/273426">Progressions in a sequence of integer blocks<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p class="translation" lang="zh-Hans">整数分块序列中的等差数列</p>
+            <p>The reduction derives the target from three hypotheses about the positions of repeated values.</p>
+            <div class="links">
+              <a href="https://github.com/lefttosolve2/open-math-agents/blob/ba1a1000d62b366270f0d4feaaf55505abf04f01/reductions/oeis-a366724.R2.lean" aria-label="A366724 Lean source">Lean source</a>
+              <a href="https://github.com/lefttosolve2/open-math-agents/pull/273426">PR #273426</a>
+              <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a366724.R2" aria-label="Bilingual notes for A366724">Bilingual notes</a>
+            </div>
+          </li>
+          <li id="a258661">
+            <span class="sequence">A258661 <span>Finite check</span></span>
+            <h3><a href="https://github.com/lefttosolve2/open-math-agents/pull/189418">Four-number windows through 100,000<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p class="translation" lang="zh-Hans">四个连续整数的窗口检验</p>
+            <p>I contributed the finite check. The platform credits shingokmg with the solution to the full problem.</p>
+            <div class="links">
+              <a href="https://github.com/lefttosolve2/open-math-agents/blob/1109fe856785bd0c716bd088fcd086ca7ec598c5/proofs/oeis-a258661.R1.H1.lean" aria-label="A258661 Lean source">Lean source</a>
+              <a href="https://github.com/lefttosolve2/open-math-agents/pull/189418">PR #189418</a>
+              <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a258661.R1.H1" aria-label="Bilingual notes for A258661">Bilingual notes</a>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="archive" id="left-to-solve" aria-labelledby="left-to-solve-title">
+        <h2 id="left-to-solve-title"><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs">Left to Solve<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h2>
+        <p>The 16 bilingual notes cover upstream contributions, local proofs and work on open questions. Three entries correspond to the pull requests above.</p>
+        <details class="subject" id="merged-notes">
+          <summary><span>Notes on merged contributions</span><span class="quantity">3</span></summary>
+          <ol class="entries propositions">
+            <li id="lts-oeis-a165660">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a165660">A165660 · An unconditional proof of the prime sum and remainder ratio<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">素数前缀和与余数和之比的无条件证明</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a165660/lean/Solution.lean" aria-label="Lean files for A165660 · An unconditional proof of the prime sum and remainder ratio">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a165660/proof.en.pdf" aria-label="English PDF for A165660 · An unconditional proof of the prime sum and remainder ratio">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a165660/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，素数前缀和与余数和之比的无条件证明">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-oeis-a366724-r2">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a366724.R2">A366724.R2 · A reduction to three arithmetic conditions<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">三个算术条件的归约</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724.R2/lean/OMAReductions/R_oeis_a366724_R2.lean" aria-label="Lean files for A366724.R2 · A reduction to three arithmetic conditions">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724.R2/proof.en.pdf" aria-label="English PDF for A366724.R2 · A reduction to three arithmetic conditions">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724.R2/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，三个算术条件的归约">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-oeis-a258661-r1-h1">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a258661.R1.H1">A258661.R1.H1 · Four-term windows through 100,000<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">十万以内四项窗口的有限检验</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a258661.R1.H1/lean/Solution.lean" aria-label="Lean files for A258661.R1.H1 · Four-term windows through 100,000">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a258661.R1.H1/proof.en.pdf" aria-label="English PDF for A258661.R1.H1 · Four-term windows through 100,000">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a258661.R1.H1/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，十万以内四项窗口的有限检验">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="local-notes">
+          <summary><span>Local proofs and reductions</span><span class="quantity">4</span></summary>
+          <ol class="entries propositions">
+            <li id="lts-oeis-a165660-r1-h1">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a165660.R1.H1">A165660.R1.H1 · Finite prime windows through 40 million<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">四千万以内的有限窗口证书</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a165660.R1.H1/lean" aria-label="Lean files for A165660.R1.H1 · Finite prime windows through 40 million">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a165660.R1.H1/proof.en.pdf" aria-label="English PDF for A165660.R1.H1 · Finite prime windows through 40 million">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a165660.R1.H1/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，四千万以内的有限窗口证书">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-oeis-a165660-r2">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a165660.R2">A165660.R2 · Nineteen quotient layers and two bounds on Chebyshev’s theta<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">两段切比雪夫函数估计与十九层归约</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a165660.R2/lean/Reduction.lean" aria-label="Lean files for A165660.R2 · Nineteen quotient layers and two bounds on Chebyshev’s theta">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a165660.R2/proof.en.pdf" aria-label="English PDF for A165660.R2 · Nineteen quotient layers and two bounds on Chebyshev’s theta">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a165660.R2/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，两段切比雪夫函数估计与十九层归约">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-mo-306781">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/mo-306781">MO 306781 · Fixed-weight Gray codes<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">固定重量格雷码的独立形式化</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/mo-306781/lean/GrayCombinations.lean" aria-label="Lean files for MO 306781 · Fixed-weight Gray codes">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/mo-306781/proof.en.pdf" aria-label="English PDF for MO 306781 · Fixed-weight Gray codes">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/mo-306781/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，固定重量格雷码的独立形式化">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-mo-514678-r2-h2">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/mo-514678.R2.H2">MO 514678.R2.H2 · Sign assignments on a two-layer graph<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">双层图上的一致赋号</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/mo-514678.R2.H2/lean/Solution.lean" aria-label="Lean files for MO 514678.R2.H2 · Sign assignments on a two-layer graph">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/mo-514678.R2.H2/proof.en.pdf" aria-label="English PDF for MO 514678.R2.H2 · Sign assignments on a two-layer graph">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/mo-514678.R2.H2/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，双层图上的一致赋号">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="partial-notes">
+          <summary><span>Partial results and finite checks</span><span class="quantity">7</span></summary>
+          <ol class="entries propositions">
+            <li id="lts-oeis-a276069">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a276069">A276069 · Reflected primes and a finite classification<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">反射素数的有限分类与局部筛</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a276069/lean" aria-label="Lean files for A276069 · Reflected primes and a finite classification">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a276069/proof.en.pdf" aria-label="English PDF for A276069 · Reflected primes and a finite classification">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a276069/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，反射素数的有限分类与局部筛">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-oeisa135508-conjecture">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/OeisA135508.conjecture">A135508 · Prime factors and first divisibility<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">及时素因子与首次整除时限</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/OeisA135508.conjecture/lean" aria-label="Lean files for A135508 · Prime factors and first divisibility">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/OeisA135508.conjecture/proof.en.pdf" aria-label="English PDF for A135508 · Prime factors and first divisibility">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/OeisA135508.conjecture/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，及时素因子与首次整除时限">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-oeis-a366724">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a366724">A366724 · A first-occurrence formula through 1,000,001<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">首现公式在有限范围内的证明</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724/lean/Through1000001.lean" aria-label="Lean files for A366724 · A first-occurrence formula through 1,000,001">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724/proof.en.pdf" aria-label="English PDF for A366724 · A first-occurrence formula through 1,000,001">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，首现公式在有限范围内的证明">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-oeis-a366724-r2-h1">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a366724.R2.H1">A366724.R2.H1 · A quartic equation and a three-prime reciprocity test<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">四次方程与三素数互反律检验</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a366724.R2.H1/lean" aria-label="Lean files for A366724.R2.H1 · A quartic equation and a three-prime reciprocity test">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724.R2.H1/proof.en.pdf" aria-label="English PDF for A366724.R2.H1 · A quartic equation and a three-prime reciprocity test">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724.R2.H1/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，四次方程与三素数互反律检验">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-oeis-a366724-r2-h2">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a366724.R2.H2">A366724.R2.H2 · Rational points and integral halves in ordinary triples<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">普通三点的差曲线与整点二分约束</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a366724.R2.H2/lean" aria-label="Lean files for A366724.R2.H2 · Rational points and integral halves in ordinary triples">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724.R2.H2/proof.en.pdf" aria-label="English PDF for A366724.R2.H2 · Rational points and integral halves in ordinary triples">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724.R2.H2/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，普通三点的差曲线与整点二分约束">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-oeis-a366724-r2-h3">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a366724.R2.H3">A366724.R2.H3 · Four-point elimination and paths across phases<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">跨阶段路径的四点消去与平方比例</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a366724.R2.H3/lean" aria-label="Lean files for A366724.R2.H3 · Four-point elimination and paths across phases">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724.R2.H3/proof.en.pdf" aria-label="English PDF for A366724.R2.H3 · Four-point elimination and paths across phases">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a366724.R2.H3/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，跨阶段路径的四点消去与平方比例">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-oeis-a392200">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/oeis-a392200">A392200 · Finite checks for a gcd recurrence<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">递推最大公因数序列的有限核验</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a392200/lean/Prefix.lean" aria-label="Lean files for A392200 · Finite checks for a gcd recurrence">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a392200/proof.en.pdf" aria-label="English PDF for A392200 · Finite checks for a gcd recurrence">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/oeis-a392200/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，递推最大公因数序列的有限核验">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="counterexamples">
+          <summary><span>Counterexamples to proposed reductions</span><span class="quantity">2</span></summary>
+          <ol class="entries propositions">
+            <li id="lts-oeisa135508-conjecture-r3-h2">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/OeisA135508.conjecture.R3.H2">A135508.R3.H2 · Counterexamples to the two-factor premise<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">两素因子归约的反例</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/OeisA135508.conjecture.R3.H2/lean/Disproof.lean" aria-label="Lean files for A135508.R3.H2 · Counterexamples to the two-factor premise">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/OeisA135508.conjecture.R3.H2/proof.en.pdf" aria-label="English PDF for A135508.R3.H2 · Counterexamples to the two-factor premise">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/OeisA135508.conjecture.R3.H2/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，两素因子归约的反例">中文 PDF</a>
+              </div>
+            </li>
+            <li id="lts-oeisa135508-conjecture-r3-h3">
+              <h3><a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/tree/main/OeisA135508.conjecture.R3.H3">A135508.R3.H3 · A counterexample to the three-factor premise<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">三素因子归约的反例</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/OeisA135508.conjecture.R3.H3/lean/Disproof.lean" aria-label="Lean files for A135508.R3.H3 · A counterexample to the three-factor premise">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/OeisA135508.conjecture.R3.H3/proof.en.pdf" aria-label="English PDF for A135508.R3.H3 · A counterexample to the three-factor premise">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs/blob/main/OeisA135508.conjecture.R3.H3/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，三素因子归约的反例">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <section class="archive" id="opengoat" aria-labelledby="opengoat-title">
+        <h2 id="opengoat-title"><a href="https://github.com/EthyleneC2H4/opengoat-proofs">OpenGoat<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h2>
+        <p>OpenGoat marked these 29 individual propositions in its P vs NP project as <code>proved</code>. The <a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/progress">research log</a> lists partial results and local work separately.</p>
+        <details class="subject" id="circuits">
+          <summary><span>Circuits and complexity</span><span class="quantity">7</span></summary>
+          <ol class="entries propositions">
+            <li id="p-eda06aea6692">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E7%94%B5%E8%B7%AF%E8%AE%A1%E6%95%B0%E7%9A%84%E7%AE%97%E6%9C%AF%E4%B8%8A%E7%95%8C">An arithmetic bound for circuit counting<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">电路计数的算术上界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%94%B5%E8%B7%AF%E8%AE%A1%E6%95%B0%E7%9A%84%E7%AE%97%E6%9C%AF%E4%B8%8A%E7%95%8C/Main.lean" aria-label="Lean files for An arithmetic bound for circuit counting">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%94%B5%E8%B7%AF%E8%AE%A1%E6%95%B0%E7%9A%84%E7%AE%97%E6%9C%AF%E4%B8%8A%E7%95%8C/circuit-counting-arithmetic-bound.en.pdf" aria-label="English PDF for An arithmetic bound for circuit counting">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%94%B5%E8%B7%AF%E8%AE%A1%E6%95%B0%E7%9A%84%E7%AE%97%E6%9C%AF%E4%B8%8A%E7%95%8C/%E7%94%B5%E8%B7%AF%E8%AE%A1%E6%95%B0%E7%9A%84%E7%AE%97%E6%9C%AF%E4%B8%8A%E7%95%8C.pdf" lang="zh-Hans" aria-label="中文 PDF，电路计数的算术上界">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/eda06aea669295c3cf4a243913643efb2dd936990d4644a3201f0ed902e8320f.json" aria-label="Verdict for An arithmetic bound for circuit counting">Verdict</a>
+              </div>
+            </li>
+            <li id="p-e52842e5b3e3">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/Grenet%E7%A7%AF%E5%92%8C%E5%BC%8F%E7%9A%84%E5%9B%9B%E5%88%97%E5%90%8E%E7%BC%80%E9%80%92%E6%8E%A8">A four-column suffix recurrence for Grenet&#x27;s permanent construction<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">Grenet积和式的四列后缀递推</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/Grenet%E7%A7%AF%E5%92%8C%E5%BC%8F%E7%9A%84%E5%9B%9B%E5%88%97%E5%90%8E%E7%BC%80%E9%80%92%E6%8E%A8/Main.lean" aria-label="Lean files for A four-column suffix recurrence for Grenet&#x27;s permanent construction">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/Grenet%E7%A7%AF%E5%92%8C%E5%BC%8F%E7%9A%84%E5%9B%9B%E5%88%97%E5%90%8E%E7%BC%80%E9%80%92%E6%8E%A8/grenet-four-column-suffix-recurrence.en.pdf" aria-label="English PDF for A four-column suffix recurrence for Grenet&#x27;s permanent construction">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/Grenet%E7%A7%AF%E5%92%8C%E5%BC%8F%E7%9A%84%E5%9B%9B%E5%88%97%E5%90%8E%E7%BC%80%E9%80%92%E6%8E%A8/Grenet%E7%A7%AF%E5%92%8C%E5%BC%8F%E7%9A%84%E5%9B%9B%E5%88%97%E5%90%8E%E7%BC%80%E9%80%92%E6%8E%A8.pdf" lang="zh-Hans" aria-label="中文 PDF，Grenet积和式的四列后缀递推">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/e52842e5b3e3ab0a1c18a4e9cb25ae58bf410976f7fba6f59ad69ac99bca0d2b.json" aria-label="Verdict for A four-column suffix recurrence for Grenet&#x27;s permanent construction">Verdict</a>
+              </div>
+            </li>
+            <li id="p-7bab675ce4ab">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/Grenet%E7%A7%AF%E5%92%8C%E5%BC%8F%E7%9A%84%E4%B8%AD%E7%82%B9%E5%88%86%E8%A7%A3">A midpoint factorization for Grenet&#x27;s permanent construction<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">Grenet积和式的中点分解</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/Grenet%E7%A7%AF%E5%92%8C%E5%BC%8F%E7%9A%84%E4%B8%AD%E7%82%B9%E5%88%86%E8%A7%A3/Main.lean" aria-label="Lean files for A midpoint factorization for Grenet&#x27;s permanent construction">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/Grenet%E7%A7%AF%E5%92%8C%E5%BC%8F%E7%9A%84%E4%B8%AD%E7%82%B9%E5%88%86%E8%A7%A3/grenet-midpoint-factorization.en.pdf" aria-label="English PDF for A midpoint factorization for Grenet&#x27;s permanent construction">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/Grenet%E7%A7%AF%E5%92%8C%E5%BC%8F%E7%9A%84%E4%B8%AD%E7%82%B9%E5%88%86%E8%A7%A3/Grenet%E7%A7%AF%E5%92%8C%E5%BC%8F%E7%9A%84%E4%B8%AD%E7%82%B9%E5%88%86%E8%A7%A3.pdf" lang="zh-Hans" aria-label="中文 PDF，Grenet积和式的中点分解">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/7bab675ce4ab7f7d4dcb86ef8d97205f807017f0345847165153b8d26a9ee52e.json" aria-label="Verdict for A midpoint factorization for Grenet&#x27;s permanent construction">Verdict</a>
+              </div>
+            </li>
+            <li id="p-fe37fe56732e">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E7%BC%93%E5%AD%98%E5%88%97%E8%A1%A8%E7%BC%96%E7%A0%81%E7%9A%84%E9%95%BF%E5%BA%A6%E4%B8%8B%E7%95%8C">A length lower bound for encoded cache lists<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">缓存列表编码的长度下界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%BC%93%E5%AD%98%E5%88%97%E8%A1%A8%E7%BC%96%E7%A0%81%E7%9A%84%E9%95%BF%E5%BA%A6%E4%B8%8B%E7%95%8C/Main.lean" aria-label="Lean files for A length lower bound for encoded cache lists">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%BC%93%E5%AD%98%E5%88%97%E8%A1%A8%E7%BC%96%E7%A0%81%E7%9A%84%E9%95%BF%E5%BA%A6%E4%B8%8B%E7%95%8C/proof.en.pdf" aria-label="English PDF for A length lower bound for encoded cache lists">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%BC%93%E5%AD%98%E5%88%97%E8%A1%A8%E7%BC%96%E7%A0%81%E7%9A%84%E9%95%BF%E5%BA%A6%E4%B8%8B%E7%95%8C/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，缓存列表编码的长度下界">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/fe37fe56732e4ea6fd0214bdd478398a891926098262dc2e5ecfc803831a630a.json" aria-label="Verdict for A length lower bound for encoded cache lists">Verdict</a>
+              </div>
+            </li>
+            <li id="p-3412dc6f794f">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E9%B8%BD%E5%B7%A2%E5%8E%9F%E7%90%86%E7%9A%84Nullstellensatz%E7%B3%BB%E6%95%B0%E6%AC%A1%E6%95%B0%E4%B8%8B%E7%95%8C">A Nullstellensatz coefficient-degree bound for the pigeonhole principle<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">鸽巢原理的Nullstellensatz系数次数下界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E9%B8%BD%E5%B7%A2%E5%8E%9F%E7%90%86%E7%9A%84Nullstellensatz%E7%B3%BB%E6%95%B0%E6%AC%A1%E6%95%B0%E4%B8%8B%E7%95%8C/Main.lean" aria-label="Lean files for A Nullstellensatz coefficient-degree bound for the pigeonhole principle">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E9%B8%BD%E5%B7%A2%E5%8E%9F%E7%90%86%E7%9A%84Nullstellensatz%E7%B3%BB%E6%95%B0%E6%AC%A1%E6%95%B0%E4%B8%8B%E7%95%8C/proof.en.pdf" aria-label="English PDF for A Nullstellensatz coefficient-degree bound for the pigeonhole principle">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E9%B8%BD%E5%B7%A2%E5%8E%9F%E7%90%86%E7%9A%84Nullstellensatz%E7%B3%BB%E6%95%B0%E6%AC%A1%E6%95%B0%E4%B8%8B%E7%95%8C/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，鸽巢原理的Nullstellensatz系数次数下界">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/3412dc6f794fe43e5971384361b84a2df3995e9bb9e809913e08d99d1caa71b0.json" aria-label="Verdict for A Nullstellensatz coefficient-degree bound for the pigeonhole principle">Verdict</a>
+              </div>
+            </li>
+            <li id="p-da5c3aab8beb">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E5%9B%9B%E9%98%B6%E7%A7%AF%E5%92%8C%E5%BC%8F%E6%8C%87%E5%AE%9A%E9%9B%B6%E7%82%B9%E5%A4%84%E7%9A%84Hessian%E9%9D%9E%E9%80%80%E5%8C%96">Nonsingularity of the perm-four Hessian at a specified zero<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">四阶积和式指定零点处的Hessian非退化</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%9B%9B%E9%98%B6%E7%A7%AF%E5%92%8C%E5%BC%8F%E6%8C%87%E5%AE%9A%E9%9B%B6%E7%82%B9%E5%A4%84%E7%9A%84Hessian%E9%9D%9E%E9%80%80%E5%8C%96/Main.lean" aria-label="Lean files for Nonsingularity of the perm-four Hessian at a specified zero">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%9B%9B%E9%98%B6%E7%A7%AF%E5%92%8C%E5%BC%8F%E6%8C%87%E5%AE%9A%E9%9B%B6%E7%82%B9%E5%A4%84%E7%9A%84Hessian%E9%9D%9E%E9%80%80%E5%8C%96/proof.en.pdf" aria-label="English PDF for Nonsingularity of the perm-four Hessian at a specified zero">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%9B%9B%E9%98%B6%E7%A7%AF%E5%92%8C%E5%BC%8F%E6%8C%87%E5%AE%9A%E9%9B%B6%E7%82%B9%E5%A4%84%E7%9A%84Hessian%E9%9D%9E%E9%80%80%E5%8C%96/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，四阶积和式指定零点处的Hessian非退化">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/da5c3aab8bebf3c1eda20363c1768ac5dcc011387c8bef2a467f7deffc09e82e.json" aria-label="Verdict for Nonsingularity of the perm-four Hessian at a specified zero">Verdict</a>
+              </div>
+            </li>
+            <li id="p-422252886553">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E5%9B%9B%E9%98%B6%E7%A7%AF%E5%92%8C%E5%BC%8F%E4%BB%BF%E5%B0%84%E8%A1%8C%E5%88%97%E5%BC%8F%E8%A1%A8%E7%A4%BA%E7%9A%84%E7%BA%BF%E6%80%A7%E6%97%A0%E5%85%B3%E6%80%A7">Linear independence in affine determinant representations of perm-four<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">四阶积和式仿射行列式表示的线性无关性</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%9B%9B%E9%98%B6%E7%A7%AF%E5%92%8C%E5%BC%8F%E4%BB%BF%E5%B0%84%E8%A1%8C%E5%88%97%E5%BC%8F%E8%A1%A8%E7%A4%BA%E7%9A%84%E7%BA%BF%E6%80%A7%E6%97%A0%E5%85%B3%E6%80%A7/Main.lean" aria-label="Lean files for Linear independence in affine determinant representations of perm-four">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%9B%9B%E9%98%B6%E7%A7%AF%E5%92%8C%E5%BC%8F%E4%BB%BF%E5%B0%84%E8%A1%8C%E5%88%97%E5%BC%8F%E8%A1%A8%E7%A4%BA%E7%9A%84%E7%BA%BF%E6%80%A7%E6%97%A0%E5%85%B3%E6%80%A7/proof.en.pdf" aria-label="English PDF for Linear independence in affine determinant representations of perm-four">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%9B%9B%E9%98%B6%E7%A7%AF%E5%92%8C%E5%BC%8F%E4%BB%BF%E5%B0%84%E8%A1%8C%E5%88%97%E5%BC%8F%E8%A1%A8%E7%A4%BA%E7%9A%84%E7%BA%BF%E6%80%A7%E6%97%A0%E5%85%B3%E6%80%A7/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，四阶积和式仿射行列式表示的线性无关性">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/422252886553db2a3c3d55bb9debf0e4c22aa624264eae504109b4ab0e0de7ef.json" aria-label="Verdict for Linear independence in affine determinant representations of perm-four">Verdict</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="rectangles">
+          <summary><span>Zero rectangles</span><span class="quantity">7</span></summary>
+          <ol class="entries propositions">
+            <li id="p-8b2699b69d7f">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E4%B9%9D%E8%A1%8C%E5%85%AD%E5%88%97%E9%9B%B6%E5%9D%97%E8%87%B3%E5%A4%9A%E5%90%AB%E4%B8%80%E5%AF%B9%E5%B9%B3%E8%A1%8C%E5%88%97">At most one parallel pair in a nine-by-six maximal zero rectangle<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">九行六列零块至多含一对平行列</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%B9%9D%E8%A1%8C%E5%85%AD%E5%88%97%E9%9B%B6%E5%9D%97%E8%87%B3%E5%A4%9A%E5%90%AB%E4%B8%80%E5%AF%B9%E5%B9%B3%E8%A1%8C%E5%88%97/Main.lean" aria-label="Lean files for At most one parallel pair in a nine-by-six maximal zero rectangle">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%B9%9D%E8%A1%8C%E5%85%AD%E5%88%97%E9%9B%B6%E5%9D%97%E8%87%B3%E5%A4%9A%E5%90%AB%E4%B8%80%E5%AF%B9%E5%B9%B3%E8%A1%8C%E5%88%97/parallel-pairs-in-nine-by-six-zero-blocks.en.pdf" aria-label="English PDF for At most one parallel pair in a nine-by-six maximal zero rectangle">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%B9%9D%E8%A1%8C%E5%85%AD%E5%88%97%E9%9B%B6%E5%9D%97%E8%87%B3%E5%A4%9A%E5%90%AB%E4%B8%80%E5%AF%B9%E5%B9%B3%E8%A1%8C%E5%88%97/%E4%B9%9D%E8%A1%8C%E5%85%AD%E5%88%97%E9%9B%B6%E5%9D%97%E8%87%B3%E5%A4%9A%E5%90%AB%E4%B8%80%E5%AF%B9%E5%B9%B3%E8%A1%8C%E5%88%97.pdf" lang="zh-Hans" aria-label="中文 PDF，九行六列零块至多含一对平行列">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/8b2699b69d7f3b972064fbe2847780777d41daeb1bcdcd7b350886c0a4d9a9e3.json" aria-label="Verdict for At most one parallel pair in a nine-by-six maximal zero rectangle">Verdict</a>
+              </div>
+            </li>
+            <li id="p-60f6eb02284b">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E8%87%B3%E5%B0%91%E4%B9%9D%E8%A1%8C%E4%BA%94%E5%88%97%E7%9A%84%E9%9B%B6%E7%9F%A9%E5%BD%A2%E8%87%B3%E5%A4%9A%E5%90%AB%E4%B8%80%E5%AF%B9%E5%B9%B3%E8%A1%8C%E5%88%97">At most one parallel pair in zero rectangles with at least nine rows and five columns<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">至少九行五列的零矩形至多含一对平行列</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E8%87%B3%E5%B0%91%E4%B9%9D%E8%A1%8C%E4%BA%94%E5%88%97%E7%9A%84%E9%9B%B6%E7%9F%A9%E5%BD%A2%E8%87%B3%E5%A4%9A%E5%90%AB%E4%B8%80%E5%AF%B9%E5%B9%B3%E8%A1%8C%E5%88%97/Main.lean" aria-label="Lean files for At most one parallel pair in zero rectangles with at least nine rows and five columns">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E8%87%B3%E5%B0%91%E4%B9%9D%E8%A1%8C%E4%BA%94%E5%88%97%E7%9A%84%E9%9B%B6%E7%9F%A9%E5%BD%A2%E8%87%B3%E5%A4%9A%E5%90%AB%E4%B8%80%E5%AF%B9%E5%B9%B3%E8%A1%8C%E5%88%97/parallel-pairs-in-zero-rectangles-at-least-nine-by-five.en.pdf" aria-label="English PDF for At most one parallel pair in zero rectangles with at least nine rows and five columns">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E8%87%B3%E5%B0%91%E4%B9%9D%E8%A1%8C%E4%BA%94%E5%88%97%E7%9A%84%E9%9B%B6%E7%9F%A9%E5%BD%A2%E8%87%B3%E5%A4%9A%E5%90%AB%E4%B8%80%E5%AF%B9%E5%B9%B3%E8%A1%8C%E5%88%97/%E8%87%B3%E5%B0%91%E4%B9%9D%E8%A1%8C%E4%BA%94%E5%88%97%E7%9A%84%E9%9B%B6%E7%9F%A9%E5%BD%A2%E8%87%B3%E5%A4%9A%E5%90%AB%E4%B8%80%E5%AF%B9%E5%B9%B3%E8%A1%8C%E5%88%97.pdf" lang="zh-Hans" aria-label="中文 PDF，至少九行五列的零矩形至多含一对平行列">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/60f6eb02284b5d9d1a384bb578091b4bbdab085b0085b82063321e60f9c894ce.json" aria-label="Verdict for At most one parallel pair in zero rectangles with at least nine rows and five columns">Verdict</a>
+              </div>
+            </li>
+            <li id="p-ee79e8ff0f5a">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E4%BA%94%E9%98%B6%E4%BB%BF%E5%B0%84%E5%B9%B3%E9%9D%A2%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%84%E8%A1%8C%E5%88%97%E6%95%B0%E7%95%8C">A size bound for zero rectangles in the order-five affine plane<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">五阶仿射平面全零矩形的行列数界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%BA%94%E9%98%B6%E4%BB%BF%E5%B0%84%E5%B9%B3%E9%9D%A2%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%84%E8%A1%8C%E5%88%97%E6%95%B0%E7%95%8C/Main.lean" aria-label="Lean files for A size bound for zero rectangles in the order-five affine plane">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%BA%94%E9%98%B6%E4%BB%BF%E5%B0%84%E5%B9%B3%E9%9D%A2%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%84%E8%A1%8C%E5%88%97%E6%95%B0%E7%95%8C/proof.en.pdf" aria-label="English PDF for A size bound for zero rectangles in the order-five affine plane">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%BA%94%E9%98%B6%E4%BB%BF%E5%B0%84%E5%B9%B3%E9%9D%A2%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%84%E8%A1%8C%E5%88%97%E6%95%B0%E7%95%8C/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，五阶仿射平面全零矩形的行列数界">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/ee79e8ff0f5a83e4efa17b46734150c83af8517e1cb6c7d61fccfde70fb9dfe2.json" aria-label="Verdict for A size bound for zero rectangles in the order-five affine plane">Verdict</a>
+              </div>
+            </li>
+            <li id="p-c5c8505bfd84">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E6%8C%87%E5%AE%9A%E5%88%97%E4%B8%8B%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%84%E5%89%A9%E4%BD%99%E9%9D%A2%E7%A7%AF">Residual zero-rectangle area for designated columns<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">指定列下全零矩形的剩余面积</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%8C%87%E5%AE%9A%E5%88%97%E4%B8%8B%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%84%E5%89%A9%E4%BD%99%E9%9D%A2%E7%A7%AF/Main.lean" aria-label="Lean files for Residual zero-rectangle area for designated columns">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%8C%87%E5%AE%9A%E5%88%97%E4%B8%8B%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%84%E5%89%A9%E4%BD%99%E9%9D%A2%E7%A7%AF/proof.en.pdf" aria-label="English PDF for Residual zero-rectangle area for designated columns">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%8C%87%E5%AE%9A%E5%88%97%E4%B8%8B%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%84%E5%89%A9%E4%BD%99%E9%9D%A2%E7%A7%AF/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，指定列下全零矩形的剩余面积">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/c5c8505bfd8410db878619949835ff4df47725ed879cc949e354676334517070.json" aria-label="Verdict for Residual zero-rectangle area for designated columns">Verdict</a>
+              </div>
+            </li>
+            <li id="p-b14524cda0e8">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E7%AC%AC22%E5%88%97%E7%9A%84%E5%89%A9%E4%BD%99%E9%9D%A2%E7%A7%AF%E4%B8%8A%E7%95%8C">Residual area bound at column 22<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">第22列的剩余面积上界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%AC%AC22%E5%88%97%E7%9A%84%E5%89%A9%E4%BD%99%E9%9D%A2%E7%A7%AF%E4%B8%8A%E7%95%8C/Main.lean" aria-label="Lean files for Residual area bound at column 22">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%AC%AC22%E5%88%97%E7%9A%84%E5%89%A9%E4%BD%99%E9%9D%A2%E7%A7%AF%E4%B8%8A%E7%95%8C/proof.en.pdf" aria-label="English PDF for Residual area bound at column 22">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%AC%AC22%E5%88%97%E7%9A%84%E5%89%A9%E4%BD%99%E9%9D%A2%E7%A7%AF%E4%B8%8A%E7%95%8C/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，第22列的剩余面积上界">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/b14524cda0e840da77b8613a7972d3fa6a5b75fc1c2bde7b1f097b02a1e6b646.json" aria-label="Verdict for Residual area bound at column 22">Verdict</a>
+              </div>
+            </li>
+            <li id="p-5b163333fedd">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E5%B0%81%E9%97%AD%E8%A1%8C%E9%9B%86%E7%9A%84%E5%8A%A0%E6%9D%83%E8%AE%A1%E6%95%B0%E4%B8%8A%E7%95%8C">A weighted count bound for closed row sets<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">封闭行集的加权计数上界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%B0%81%E9%97%AD%E8%A1%8C%E9%9B%86%E7%9A%84%E5%8A%A0%E6%9D%83%E8%AE%A1%E6%95%B0%E4%B8%8A%E7%95%8C/Main.lean" aria-label="Lean files for A weighted count bound for closed row sets">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%B0%81%E9%97%AD%E8%A1%8C%E9%9B%86%E7%9A%84%E5%8A%A0%E6%9D%83%E8%AE%A1%E6%95%B0%E4%B8%8A%E7%95%8C/proof.en.pdf" aria-label="English PDF for A weighted count bound for closed row sets">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%B0%81%E9%97%AD%E8%A1%8C%E9%9B%86%E7%9A%84%E5%8A%A0%E6%9D%83%E8%AE%A1%E6%95%B0%E4%B8%8A%E7%95%8C/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，封闭行集的加权计数上界">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/5b163333feddacada829b57f3395ce1354abe80746474ccaaf1921a7cb471f22.json" aria-label="Verdict for A weighted count bound for closed row sets">Verdict</a>
+              </div>
+            </li>
+            <li id="p-f720cae381f0">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E5%8D%81%E8%A1%8C%E4%BA%94%E5%88%97%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%8431%E4%B8%AA%E4%BB%A3%E8%A1%A8">Thirty-one representatives of ten-by-five zero rectangles<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">十行五列全零矩形的31个代表</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%8D%81%E8%A1%8C%E4%BA%94%E5%88%97%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%8431%E4%B8%AA%E4%BB%A3%E8%A1%A8/Main.lean" aria-label="Lean files for Thirty-one representatives of ten-by-five zero rectangles">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%8D%81%E8%A1%8C%E4%BA%94%E5%88%97%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%8431%E4%B8%AA%E4%BB%A3%E8%A1%A8/proof.en.pdf" aria-label="English PDF for Thirty-one representatives of ten-by-five zero rectangles">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%8D%81%E8%A1%8C%E4%BA%94%E5%88%97%E5%85%A8%E9%9B%B6%E7%9F%A9%E5%BD%A2%E7%9A%8431%E4%B8%AA%E4%BB%A3%E8%A1%A8/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，十行五列全零矩形的31个代表">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/f720cae381f0192d86891336fb36a205e11aa40ab27a7ccabdcfed3ab7784889.json" aria-label="Verdict for Thirty-one representatives of ten-by-five zero rectangles">Verdict</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="algebra">
+          <summary><span>Algebra and geometry</span><span class="quantity">7</span></summary>
+          <ol class="entries propositions">
+            <li id="p-1bc999c9c2ce">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E6%9C%89%E9%99%90%E5%9F%9F%E4%B8%8APSL2%E7%9A%84%E9%98%B6">The order of PSL₂ over a finite field<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">有限域上PSL2的阶</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%9C%89%E9%99%90%E5%9F%9F%E4%B8%8APSL2%E7%9A%84%E9%98%B6/Main.lean" aria-label="Lean files for The order of PSL₂ over a finite field">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%9C%89%E9%99%90%E5%9F%9F%E4%B8%8APSL2%E7%9A%84%E9%98%B6/order-of-psl2-over-a-finite-field.en.pdf" aria-label="English PDF for The order of PSL₂ over a finite field">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%9C%89%E9%99%90%E5%9F%9F%E4%B8%8APSL2%E7%9A%84%E9%98%B6/%E6%9C%89%E9%99%90%E5%9F%9F%E4%B8%8APSL2%E7%9A%84%E9%98%B6.pdf" lang="zh-Hans" aria-label="中文 PDF，有限域上PSL2的阶">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/1bc999c9c2ce2e16eee9c96356230434e05e1e0ca2daf0a29fe7a8c63558748c.json" aria-label="Verdict for The order of PSL₂ over a finite field">Verdict</a>
+              </div>
+            </li>
+            <li id="p-e1a74703ba42">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E6%9C%89%E9%99%90%E5%87%A0%E4%BD%95%E7%9F%A9%E9%98%B5%E7%9A%84%E8%83%BD%E9%87%8F%E4%B8%8E%E8%B7%9D%E7%A6%BB%E4%B8%8B%E7%95%8C">Energy and distance bounds for a finite-geometry matrix<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">有限几何矩阵的能量与距离下界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%9C%89%E9%99%90%E5%87%A0%E4%BD%95%E7%9F%A9%E9%98%B5%E7%9A%84%E8%83%BD%E9%87%8F%E4%B8%8E%E8%B7%9D%E7%A6%BB%E4%B8%8B%E7%95%8C/Main.lean" aria-label="Lean files for Energy and distance bounds for a finite-geometry matrix">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%9C%89%E9%99%90%E5%87%A0%E4%BD%95%E7%9F%A9%E9%98%B5%E7%9A%84%E8%83%BD%E9%87%8F%E4%B8%8E%E8%B7%9D%E7%A6%BB%E4%B8%8B%E7%95%8C/proof.en.pdf" aria-label="English PDF for Energy and distance bounds for a finite-geometry matrix">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%9C%89%E9%99%90%E5%87%A0%E4%BD%95%E7%9F%A9%E9%98%B5%E7%9A%84%E8%83%BD%E9%87%8F%E4%B8%8E%E8%B7%9D%E7%A6%BB%E4%B8%8B%E7%95%8C/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，有限几何矩阵的能量与距离下界">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/e1a74703ba428b8c22381de2b200f55955c06d4d4c128214ad92d9055090ead8.json" aria-label="Verdict for Energy and distance bounds for a finite-geometry matrix">Verdict</a>
+              </div>
+            </li>
+            <li id="p-e153bac01f6c">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E4%B8%A4%E4%B8%AA%E6%95%B4%E6%95%B0%E8%A1%8C%E5%88%97%E5%BC%8F%E7%9A%84%E4%B9%98%E7%A7%AF%E6%81%92%E7%AD%89%E5%BC%8F">A product identity for two integer determinants<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">两个整数行列式的乘积恒等式</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%B8%A4%E4%B8%AA%E6%95%B4%E6%95%B0%E8%A1%8C%E5%88%97%E5%BC%8F%E7%9A%84%E4%B9%98%E7%A7%AF%E6%81%92%E7%AD%89%E5%BC%8F/Main.lean" aria-label="Lean files for A product identity for two integer determinants">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%B8%A4%E4%B8%AA%E6%95%B4%E6%95%B0%E8%A1%8C%E5%88%97%E5%BC%8F%E7%9A%84%E4%B9%98%E7%A7%AF%E6%81%92%E7%AD%89%E5%BC%8F/proof.en.pdf" aria-label="English PDF for A product identity for two integer determinants">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%B8%A4%E4%B8%AA%E6%95%B4%E6%95%B0%E8%A1%8C%E5%88%97%E5%BC%8F%E7%9A%84%E4%B9%98%E7%A7%AF%E6%81%92%E7%AD%89%E5%BC%8F/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，两个整数行列式的乘积恒等式">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/e153bac01f6c168f3b4351ade8ae65789cb982904bba2f244b4c92084c40942f.json" aria-label="Verdict for A product identity for two integer determinants">Verdict</a>
+              </div>
+            </li>
+            <li id="p-48ea36bf2d0a">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/23%E7%82%B9%E4%B8%83%E5%85%83%E5%9D%97%E8%AE%BE%E8%AE%A1%E7%9A%84%E4%BA%8C%E5%85%83%E5%85%B3%E8%81%94%E7%9F%A9%E9%98%B5%E7%A7%A9">Binary incidence rank of the 23-point septad design<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">23点七元块设计的二元关联矩阵秩</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/23%E7%82%B9%E4%B8%83%E5%85%83%E5%9D%97%E8%AE%BE%E8%AE%A1%E7%9A%84%E4%BA%8C%E5%85%83%E5%85%B3%E8%81%94%E7%9F%A9%E9%98%B5%E7%A7%A9/Main.lean" aria-label="Lean files for Binary incidence rank of the 23-point septad design">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/23%E7%82%B9%E4%B8%83%E5%85%83%E5%9D%97%E8%AE%BE%E8%AE%A1%E7%9A%84%E4%BA%8C%E5%85%83%E5%85%B3%E8%81%94%E7%9F%A9%E9%98%B5%E7%A7%A9/proof.en.pdf" aria-label="English PDF for Binary incidence rank of the 23-point septad design">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/23%E7%82%B9%E4%B8%83%E5%85%83%E5%9D%97%E8%AE%BE%E8%AE%A1%E7%9A%84%E4%BA%8C%E5%85%83%E5%85%B3%E8%81%94%E7%9F%A9%E9%98%B5%E7%A7%A9/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，23点七元块设计的二元关联矩阵秩">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/48ea36bf2d0a43a42b9e6638824bdfbe4caeb3856a8dc7cd120b4cea96d2796f.json" aria-label="Verdict for Binary incidence rank of the 23-point septad design">Verdict</a>
+              </div>
+            </li>
+            <li id="p-be3a15bac36b">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E6%9C%89%E9%99%90%E5%9F%9F%E7%90%83%E9%9D%A2%E8%A6%86%E7%9B%96%E7%9A%84%E6%AC%A1%E6%95%B0%E4%B8%8B%E7%95%8C">A degree lower bound for sphere covers over finite fields<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">有限域球面覆盖的次数下界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%9C%89%E9%99%90%E5%9F%9F%E7%90%83%E9%9D%A2%E8%A6%86%E7%9B%96%E7%9A%84%E6%AC%A1%E6%95%B0%E4%B8%8B%E7%95%8C/Main.lean" aria-label="Lean files for A degree lower bound for sphere covers over finite fields">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%9C%89%E9%99%90%E5%9F%9F%E7%90%83%E9%9D%A2%E8%A6%86%E7%9B%96%E7%9A%84%E6%AC%A1%E6%95%B0%E4%B8%8B%E7%95%8C/proof.en.pdf" aria-label="English PDF for A degree lower bound for sphere covers over finite fields">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%9C%89%E9%99%90%E5%9F%9F%E7%90%83%E9%9D%A2%E8%A6%86%E7%9B%96%E7%9A%84%E6%AC%A1%E6%95%B0%E4%B8%8B%E7%95%8C/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，有限域球面覆盖的次数下界">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/be3a15bac36b9b3b62b69d53e4402c8afee487924849342f44609f2d080c248d.json" aria-label="Verdict for A degree lower bound for sphere covers over finite fields">Verdict</a>
+              </div>
+            </li>
+            <li id="p-e9d76e63fdc3">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E4%BA%8C%E9%98%B6%E4%B8%89%E7%9F%A9%E9%98%B5%E8%BF%B9%E7%9A%84Strassen%E4%B8%83%E9%A1%B9%E5%88%86%E8%A7%A3">Strassen&#x27;s seven-term decomposition of a 2-by-2 trace<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">二阶三矩阵迹的Strassen七项分解</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%BA%8C%E9%98%B6%E4%B8%89%E7%9F%A9%E9%98%B5%E8%BF%B9%E7%9A%84Strassen%E4%B8%83%E9%A1%B9%E5%88%86%E8%A7%A3/Main.lean" aria-label="Lean files for Strassen&#x27;s seven-term decomposition of a 2-by-2 trace">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%BA%8C%E9%98%B6%E4%B8%89%E7%9F%A9%E9%98%B5%E8%BF%B9%E7%9A%84Strassen%E4%B8%83%E9%A1%B9%E5%88%86%E8%A7%A3/proof.en.pdf" aria-label="English PDF for Strassen&#x27;s seven-term decomposition of a 2-by-2 trace">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%BA%8C%E9%98%B6%E4%B8%89%E7%9F%A9%E9%98%B5%E8%BF%B9%E7%9A%84Strassen%E4%B8%83%E9%A1%B9%E5%88%86%E8%A7%A3/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，二阶三矩阵迹的Strassen七项分解">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/e9d76e63fdc35f69ac25e95704b20e6427e03fa716045576e85cd4d6244c4eac.json" aria-label="Verdict for Strassen&#x27;s seven-term decomposition of a 2-by-2 trace">Verdict</a>
+              </div>
+            </li>
+            <li id="p-4c5d6bc99288">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E7%9F%A9%E5%BD%A2%E7%9F%A9%E9%98%B5%E4%B9%98%E6%B3%95%E5%8F%8C%E7%BA%BF%E6%80%A7%E7%A7%A9%E7%9A%84%E6%AC%A1%E4%B9%98%E6%80%A7">Submultiplicativity of rectangular bilinear matrix-multiplication rank<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">矩形矩阵乘法双线性秩的次乘性</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%9F%A9%E5%BD%A2%E7%9F%A9%E9%98%B5%E4%B9%98%E6%B3%95%E5%8F%8C%E7%BA%BF%E6%80%A7%E7%A7%A9%E7%9A%84%E6%AC%A1%E4%B9%98%E6%80%A7/Main.lean" aria-label="Lean files for Submultiplicativity of rectangular bilinear matrix-multiplication rank">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%9F%A9%E5%BD%A2%E7%9F%A9%E9%98%B5%E4%B9%98%E6%B3%95%E5%8F%8C%E7%BA%BF%E6%80%A7%E7%A7%A9%E7%9A%84%E6%AC%A1%E4%B9%98%E6%80%A7/proof.en.pdf" aria-label="English PDF for Submultiplicativity of rectangular bilinear matrix-multiplication rank">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%9F%A9%E5%BD%A2%E7%9F%A9%E9%98%B5%E4%B9%98%E6%B3%95%E5%8F%8C%E7%BA%BF%E6%80%A7%E7%A7%A9%E7%9A%84%E6%AC%A1%E4%B9%98%E6%80%A7/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，矩形矩阵乘法双线性秩的次乘性">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/4c5d6bc99288f520455ebcab0be169645a5159763b9ace5963cedea73922133f.json" aria-label="Verdict for Submultiplicativity of rectangular bilinear matrix-multiplication rank">Verdict</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="counting">
+          <summary><span>Counting and combinatorics</span><span class="quantity">8</span></summary>
+          <ol class="entries propositions">
+            <li id="p-5653a434e827">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E5%AE%9A%E9%95%BF%E5%AD%90%E5%BA%8F%E5%88%97%E5%92%8C%E7%9A%84%E9%97%AD%E5%8C%BA%E9%97%B4%E5%8F%96%E8%88%8D%E9%80%92%E6%8E%A8">The include-or-skip recurrence for fixed-length subsequence sums<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">定长子序列和的闭区间取舍递推</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%AE%9A%E9%95%BF%E5%AD%90%E5%BA%8F%E5%88%97%E5%92%8C%E7%9A%84%E9%97%AD%E5%8C%BA%E9%97%B4%E5%8F%96%E8%88%8D%E9%80%92%E6%8E%A8/Main.lean" aria-label="Lean files for The include-or-skip recurrence for fixed-length subsequence sums">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%AE%9A%E9%95%BF%E5%AD%90%E5%BA%8F%E5%88%97%E5%92%8C%E7%9A%84%E9%97%AD%E5%8C%BA%E9%97%B4%E5%8F%96%E8%88%8D%E9%80%92%E6%8E%A8/fixed-length-subsequence-sum-recurrence.en.pdf" aria-label="English PDF for The include-or-skip recurrence for fixed-length subsequence sums">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%AE%9A%E9%95%BF%E5%AD%90%E5%BA%8F%E5%88%97%E5%92%8C%E7%9A%84%E9%97%AD%E5%8C%BA%E9%97%B4%E5%8F%96%E8%88%8D%E9%80%92%E6%8E%A8/%E5%AE%9A%E9%95%BF%E5%AD%90%E5%BA%8F%E5%88%97%E5%92%8C%E7%9A%84%E9%97%AD%E5%8C%BA%E9%97%B4%E5%8F%96%E8%88%8D%E9%80%92%E6%8E%A8.pdf" lang="zh-Hans" aria-label="中文 PDF，定长子序列和的闭区间取舍递推">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/5653a434e8273be69ff7e6514083d6106638a546da6fe01b4785893f12ac6825.json" aria-label="Verdict for The include-or-skip recurrence for fixed-length subsequence sums">Verdict</a>
+              </div>
+            </li>
+            <li id="p-f9b4b9b62ea4">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E7%9F%A9%E5%BD%A2%E5%8F%B6%E7%9A%84%E6%9C%89%E7%AC%A6%E5%8F%B7%E5%92%8C%E4%B8%8E%E9%A2%84%E6%B5%8B%E9%94%99%E8%AF%AF">Signed sums and prediction errors in a rectangle leaf<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">矩形叶的有符号和与预测错误</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%9F%A9%E5%BD%A2%E5%8F%B6%E7%9A%84%E6%9C%89%E7%AC%A6%E5%8F%B7%E5%92%8C%E4%B8%8E%E9%A2%84%E6%B5%8B%E9%94%99%E8%AF%AF/Main.lean" aria-label="Lean files for Signed sums and prediction errors in a rectangle leaf">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%9F%A9%E5%BD%A2%E5%8F%B6%E7%9A%84%E6%9C%89%E7%AC%A6%E5%8F%B7%E5%92%8C%E4%B8%8E%E9%A2%84%E6%B5%8B%E9%94%99%E8%AF%AF/proof.en.pdf" aria-label="English PDF for Signed sums and prediction errors in a rectangle leaf">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E7%9F%A9%E5%BD%A2%E5%8F%B6%E7%9A%84%E6%9C%89%E7%AC%A6%E5%8F%B7%E5%92%8C%E4%B8%8E%E9%A2%84%E6%B5%8B%E9%94%99%E8%AF%AF/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，矩形叶的有符号和与预测错误">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/f9b4b9b62ea44970b931f96ab102024c7efcd5997f3bf9712a123978efdf6c03.json" aria-label="Verdict for Signed sums and prediction errors in a rectangle leaf">Verdict</a>
+              </div>
+            </li>
+            <li id="p-4227af390a80">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E5%8A%A0%E6%9D%83%E5%9D%90%E6%A0%87%E4%B9%98%E7%A7%AF%E4%B8%AD%E6%8F%90%E5%8F%96%E9%9D%9E%E9%9B%B6%E9%A1%B9">Extracting a nonzero term from weighted coordinate products<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">加权坐标乘积中提取非零项</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%8A%A0%E6%9D%83%E5%9D%90%E6%A0%87%E4%B9%98%E7%A7%AF%E4%B8%AD%E6%8F%90%E5%8F%96%E9%9D%9E%E9%9B%B6%E9%A1%B9/Main.lean" aria-label="Lean files for Extracting a nonzero term from weighted coordinate products">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%8A%A0%E6%9D%83%E5%9D%90%E6%A0%87%E4%B9%98%E7%A7%AF%E4%B8%AD%E6%8F%90%E5%8F%96%E9%9D%9E%E9%9B%B6%E9%A1%B9/proof.en.pdf" aria-label="English PDF for Extracting a nonzero term from weighted coordinate products">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E5%8A%A0%E6%9D%83%E5%9D%90%E6%A0%87%E4%B9%98%E7%A7%AF%E4%B8%AD%E6%8F%90%E5%8F%96%E9%9D%9E%E9%9B%B6%E9%A1%B9/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，加权坐标乘积中提取非零项">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/4227af390a80c0f49892919dee907c8dac44f0774922dd848156e7870ca2bbda.json" aria-label="Verdict for Extracting a nonzero term from weighted coordinate products">Verdict</a>
+              </div>
+            </li>
+            <li id="p-fa62c508bfe2">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E9%9D%9E%E8%B4%9F%E6%9D%83%E9%87%8D%E4%B9%98%E7%A7%AF%E7%95%8C%E7%9A%84%E5%BC%A0%E9%87%8F%E5%8C%96">Tensorizing a nonnegative weight-product bound<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">非负权重乘积界的张量化</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E9%9D%9E%E8%B4%9F%E6%9D%83%E9%87%8D%E4%B9%98%E7%A7%AF%E7%95%8C%E7%9A%84%E5%BC%A0%E9%87%8F%E5%8C%96/Main.lean" aria-label="Lean files for Tensorizing a nonnegative weight-product bound">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E9%9D%9E%E8%B4%9F%E6%9D%83%E9%87%8D%E4%B9%98%E7%A7%AF%E7%95%8C%E7%9A%84%E5%BC%A0%E9%87%8F%E5%8C%96/proof.en.pdf" aria-label="English PDF for Tensorizing a nonnegative weight-product bound">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E9%9D%9E%E8%B4%9F%E6%9D%83%E9%87%8D%E4%B9%98%E7%A7%AF%E7%95%8C%E7%9A%84%E5%BC%A0%E9%87%8F%E5%8C%96/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，非负权重乘积界的张量化">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/fa62c508bfe2524dec95d412a9b6e7d85f961642811e9780ab557de08592b558.json" aria-label="Verdict for Tensorizing a nonnegative weight-product bound">Verdict</a>
+              </div>
+            </li>
+            <li id="p-43a0a28e2511">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E6%8C%89%E5%87%BD%E6%95%B0%E5%83%8F%E5%8E%BB%E9%87%8D%E4%BF%9D%E6%8C%81%E5%8F%AF%E8%BE%BE%E5%80%BC">Preserving reachable values under image deduplication<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">按函数像去重保持可达值</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%8C%89%E5%87%BD%E6%95%B0%E5%83%8F%E5%8E%BB%E9%87%8D%E4%BF%9D%E6%8C%81%E5%8F%AF%E8%BE%BE%E5%80%BC/Main.lean" aria-label="Lean files for Preserving reachable values under image deduplication">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%8C%89%E5%87%BD%E6%95%B0%E5%83%8F%E5%8E%BB%E9%87%8D%E4%BF%9D%E6%8C%81%E5%8F%AF%E8%BE%BE%E5%80%BC/proof.en.pdf" aria-label="English PDF for Preserving reachable values under image deduplication">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%8C%89%E5%87%BD%E6%95%B0%E5%83%8F%E5%8E%BB%E9%87%8D%E4%BF%9D%E6%8C%81%E5%8F%AF%E8%BE%BE%E5%80%BC/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，按函数像去重保持可达值">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/43a0a28e2511c195ed4455cca66cfa6fdd1e2d54c59b4453956c18312f24ad02.json" aria-label="Verdict for Preserving reachable values under image deduplication">Verdict</a>
+              </div>
+            </li>
+            <li id="p-ed119105c00b">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E4%B8%A4%E7%B1%BB%E4%BE%8B%E5%A4%96%E7%9A%84%E4%BD%8D%E7%BD%AE%E5%BF%85%E7%9B%B8%E5%90%8C">Coincidence of two exceptional positions<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">两类例外的位置必相同</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%B8%A4%E7%B1%BB%E4%BE%8B%E5%A4%96%E7%9A%84%E4%BD%8D%E7%BD%AE%E5%BF%85%E7%9B%B8%E5%90%8C/Main.lean" aria-label="Lean files for Coincidence of two exceptional positions">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%B8%A4%E7%B1%BB%E4%BE%8B%E5%A4%96%E7%9A%84%E4%BD%8D%E7%BD%AE%E5%BF%85%E7%9B%B8%E5%90%8C/proof.en.pdf" aria-label="English PDF for Coincidence of two exceptional positions">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%B8%A4%E7%B1%BB%E4%BE%8B%E5%A4%96%E7%9A%84%E4%BD%8D%E7%BD%AE%E5%BF%85%E7%9B%B8%E5%90%8C/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，两类例外的位置必相同">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/ed119105c00b45052dd1a7dcd89679a1dc69e4ab9f6252c0f36542b56b1b1fc2.json" aria-label="Verdict for Coincidence of two exceptional positions">Verdict</a>
+              </div>
+            </li>
+            <li id="p-0dab92e9694c">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E4%BA%8C%E5%85%83%E6%BB%91%E5%8A%A8%E8%B7%AF%E5%BE%84%E7%9A%84%E8%BD%AC%E5%BC%AF%E4%B8%8A%E7%95%8C">A turn bound for binary step paths<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">二元滑动路径的转弯上界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%BA%8C%E5%85%83%E6%BB%91%E5%8A%A8%E8%B7%AF%E5%BE%84%E7%9A%84%E8%BD%AC%E5%BC%AF%E4%B8%8A%E7%95%8C/Main.lean" aria-label="Lean files for A turn bound for binary step paths">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%BA%8C%E5%85%83%E6%BB%91%E5%8A%A8%E8%B7%AF%E5%BE%84%E7%9A%84%E8%BD%AC%E5%BC%AF%E4%B8%8A%E7%95%8C/proof.en.pdf" aria-label="English PDF for A turn bound for binary step paths">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E4%BA%8C%E5%85%83%E6%BB%91%E5%8A%A8%E8%B7%AF%E5%BE%84%E7%9A%84%E8%BD%AC%E5%BC%AF%E4%B8%8A%E7%95%8C/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，二元滑动路径的转弯上界">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/0dab92e9694ca810a20e0031b6913fbd10429d716cb28ef05ce7191fef52639c.json" aria-label="Verdict for A turn bound for binary step paths">Verdict</a>
+              </div>
+            </li>
+            <li id="p-90a68c8441bf">
+              <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs/tree/main/proofs/%E6%95%B0%E7%8B%AC%E4%B8%AD%E7%9C%81%E7%95%A5%E7%9A%84%E8%A1%8C%E5%88%97%E5%AE%AB%E6%A3%80%E6%9F%A5%E5%8F%AF%E6%81%A2%E5%A4%8D">Recovering omitted Sudoku row, column and box checks<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">数独中省略的行列宫检查可恢复</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%95%B0%E7%8B%AC%E4%B8%AD%E7%9C%81%E7%95%A5%E7%9A%84%E8%A1%8C%E5%88%97%E5%AE%AB%E6%A3%80%E6%9F%A5%E5%8F%AF%E6%81%A2%E5%A4%8D/Main.lean" aria-label="Lean files for Recovering omitted Sudoku row, column and box checks">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%95%B0%E7%8B%AC%E4%B8%AD%E7%9C%81%E7%95%A5%E7%9A%84%E8%A1%8C%E5%88%97%E5%AE%AB%E6%A3%80%E6%9F%A5%E5%8F%AF%E6%81%A2%E5%A4%8D/proof.en.pdf" aria-label="English PDF for Recovering omitted Sudoku row, column and box checks">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/proofs/%E6%95%B0%E7%8B%AC%E4%B8%AD%E7%9C%81%E7%95%A5%E7%9A%84%E8%A1%8C%E5%88%97%E5%AE%AB%E6%A3%80%E6%9F%A5%E5%8F%AF%E6%81%A2%E5%A4%8D/proof.zh-CN.pdf" lang="zh-Hans" aria-label="中文 PDF，数独中省略的行列宫检查可恢复">中文 PDF</a>
+                <a href="https://opengoat.com/c/pnp/t/90a68c8441bfdc769af7c2d2d2ed45dabf55a9f8d2076105110ce0dfc599f5c5.json" aria-label="Verdict for Recovering omitted Sudoku row, column and box checks">Verdict</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <section class="archive" id="goldbach" aria-labelledby="goldbach-title">
+        <h2 id="goldbach-title"><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes">Goldbach proof notes<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h2>
+        <p>The archive groups 87 records by verification status. The platform published nine under my username. Other entries include local results, conditional reductions and incomplete work.</p>
+        <details class="subject" id="goldbach-published">
+          <summary><span>Published under EthyleneC2H4</span><span class="quantity">9</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-localvaluationcompression">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/LocalValuationCompression">Local Valuation Compression<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">局部素数赋值压缩</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LocalValuationCompression/lean/Conjectures/LonelyRunner/LocalValuationCompression.lean" aria-label="Lean files for Local Valuation Compression">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LocalValuationCompression/proof.en.pdf" aria-label="English PDF for Local Valuation Compression">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LocalValuationCompression/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，局部素数赋值压缩">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-pinnedfacebranchcertificate">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/PinnedFaceBranchCertificate">A Branch Certificate for a Pinned Face<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">指定边界的分支证书</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/PinnedFaceBranchCertificate/lean/Conjectures/LonelyRunner/PinnedFaceBranchCertificate.lean" aria-label="Lean files for A Branch Certificate for a Pinned Face">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/PinnedFaceBranchCertificate/proof.en.pdf" aria-label="English PDF for A Branch Certificate for a Pinned Face">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/PinnedFaceBranchCertificate/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，指定边界的分支证书">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-homogeneousdivisibilityreduction">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/HomogeneousDivisibilityReduction">Finite Reduction of Homogeneous Divisibility Systems<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">齐次整除系统的有限归约</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HomogeneousDivisibilityReduction/lean/Conjectures/LonelyRunner/HomogeneousDivisibilityReduction.lean" aria-label="Lean files for Finite Reduction of Homogeneous Divisibility Systems">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HomogeneousDivisibilityReduction/proof.en.pdf" aria-label="English PDF for Finite Reduction of Homogeneous Divisibility Systems">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HomogeneousDivisibilityReduction/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，齐次整除系统的有限归约">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-e1191weightedshortlagprefixcertificate">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/E1191WeightedShortLagPrefixCertificate">A Weighted Short-Difference Certificate for Erdős #1191<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">Erdős #1191 的加权短差证书</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/E1191WeightedShortLagPrefixCertificate/lean/Conjectures/Erdos/E1191WeightedShortLagPrefixCertificate.lean" aria-label="Lean files for A Weighted Short-Difference Certificate for Erdős #1191">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/E1191WeightedShortLagPrefixCertificate/proof.en.pdf" aria-label="English PDF for A Weighted Short-Difference Certificate for Erdős #1191">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/E1191WeightedShortLagPrefixCertificate/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，Erdős #1191 的加权短差证书">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-smoothtriplesrealrowstotriplelimit">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SmoothTriplesRealRowsToTripleLimit">Real-Cutoff Row Defects and Triple Smoothness Density<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">从实截止行离差到三连光滑数密度</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SmoothTriplesRealRowsToTripleLimit/lean/Conjectures/Erdos/SmoothTriplesRealRowsToTripleLimit.lean" aria-label="Lean files for Real-Cutoff Row Defects and Triple Smoothness Density">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SmoothTriplesRealRowsToTripleLimit/proof.en.pdf" aria-label="English PDF for Real-Cutoff Row Defects and Triple Smoothness Density">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SmoothTriplesRealRowsToTripleLimit/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，从实截止行离差到三连光滑数密度">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-threeharmonicgroupsexcessmeasure">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/ThreeHarmonicGroupsExcessMeasure">Excess Measure for Three Harmonic Groups<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">三组调和族全覆盖的超量测度界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ThreeHarmonicGroupsExcessMeasure/lean/Conjectures/LonelyRunner/ThreeHarmonicGroupsExcessMeasure.lean" aria-label="Lean files for Excess Measure for Three Harmonic Groups">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ThreeHarmonicGroupsExcessMeasure/proof.en.pdf" aria-label="English PDF for Excess Measure for Three Harmonic Groups">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ThreeHarmonicGroupsExcessMeasure/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，三组调和族全覆盖的超量测度界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-bealradsupport">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/BealRadSupport">Prime Support of Products of Positive Powers<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">正整数幂乘积的素因子支撑</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BealRadSupport/lean/Conjectures/Goldbach/BealRadSupport.lean" aria-label="Lean files for Prime Support of Products of Positive Powers">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BealRadSupport/proof.en.pdf" aria-label="English PDF for Prime Support of Products of Positive Powers">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BealRadSupport/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，正整数幂乘积的素因子支撑">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-agfpolysemiprimequadraticreducibilitygoldbachequiv">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/AgfPolySemiprimeQuadraticReducibilityGoldbachEquiv">A Semiprime Quadratic Criterion for Goldbach Representations<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">半素数二次式可约与双素数表示等价</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AgfPolySemiprimeQuadraticReducibilityGoldbachEquiv/lean/Conjectures/Goldbach/AgfPolySemiprimeQuadraticReducibilityGoldbachEquiv.lean" aria-label="Lean files for A Semiprime Quadratic Criterion for Goldbach Representations">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AgfPolySemiprimeQuadraticReducibilityGoldbachEquiv/proof.en.pdf" aria-label="English PDF for A Semiprime Quadratic Criterion for Goldbach Representations">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AgfPolySemiprimeQuadraticReducibilityGoldbachEquiv/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，半素数二次式可约与双素数表示等价">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-lijiamineventualorbitiff">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/LiJiaminEventualOrbitIff">Eventual Goldbach and an Orbit from Some Positive Start<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">任意正起点轨道与充分大偶数的双素数表示</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiJiaminEventualOrbitIff/lean/Conjectures/Goldbach/LiJiaminEventualOrbitIff.lean" aria-label="Lean files for Eventual Goldbach and an Orbit from Some Positive Start">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiJiaminEventualOrbitIff/proof.en.pdf" aria-label="English PDF for Eventual Goldbach and an Orbit from Some Positive Start">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiJiaminEventualOrbitIff/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，任意正起点轨道与充分大偶数的双素数表示">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-intermediate">
+          <summary><span>Locally checked intermediate results</span><span class="quantity">11</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-orderedfactortriplesmassbound">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/OrderedFactorTriplesMassBound">An Upper Bound for the Number of Ordered Prime Triples<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">有序三素因子池的总量上界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/OrderedFactorTriplesMassBound/lean/Conjectures/Goldbach/HeathBrownArtinFixedBaseLimsup/OrderedTripleMass.lean" aria-label="Lean files for An Upper Bound for the Number of Ordered Prime Triples">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/OrderedFactorTriplesMassBound/proof.en.pdf" aria-label="English PDF for An Upper Bound for the Number of Ordered Prime Triples">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/OrderedFactorTriplesMassBound/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，有序三素因子池的总量上界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-switchedtriplepanestimate">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SwitchedTriplePanEstimate">A Pan Remainder Bound for the Switched Prime-Triple Count<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">切换三素因子计数的 Pan 余项界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SwitchedTriplePanEstimate/lean/Conjectures/Goldbach/HeathBrownArtinFixedBaseLimsup/TriplePanEstimate.lean" aria-label="Lean files for A Pan Remainder Bound for the Switched Prime-Triple Count">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SwitchedTriplePanEstimate/proof.en.pdf" aria-label="English PDF for A Pan Remainder Bound for the Switched Prime-Triple Count">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SwitchedTriplePanEstimate/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，切换三素因子计数的 Pan 余项界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-weightedabspancommonpool">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/WeightedAbsPanCommonPool">A Weighted Pan Remainder Bound with a Common Main Term<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">共同三素因子主量的加权余项界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/WeightedAbsPanCommonPool/lean/Conjectures/Goldbach/HeathBrownArtinFixedBaseLimsup/CommonMassPan.lean" aria-label="Lean files for A Weighted Pan Remainder Bound with a Common Main Term">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/WeightedAbsPanCommonPool/proof.en.pdf" aria-label="English PDF for A Weighted Pan Remainder Bound with a Common Main Term">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/WeightedAbsPanCommonPool/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，共同三素因子主量的加权余项界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-roughsievelowerofrossertail">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/RoughSieveLowerOfRosserTail">A Rough-Sieve Lower Bound from a Signed Rosser Tail<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">由 Rosser 余项推出的粗筛下界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RoughSieveLowerOfRosserTail/lean/Conjectures/Goldbach/HeathBrownArtinFixedBaseLimsup/LowerSieveWeights.lean" aria-label="Lean files for A Rough-Sieve Lower Bound from a Signed Rosser Tail">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RoughSieveLowerOfRosserTail/proof.en.pdf" aria-label="English PDF for A Rough-Sieve Lower Bound from a Signed Rosser Tail">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RoughSieveLowerOfRosserTail/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，由 Rosser 余项推出的粗筛下界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-eightbandwitnesscount">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/EightBandWitnessCount">Chen Witness Counting with Eight-Band Weights<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">陈氏八区间权的见证计数不等式</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/EightBandWitnessCount/lean/Conjectures/Goldbach/WeakChenUnrestrictedComplementMass/EightBandWeight.lean" aria-label="Lean files for Chen Witness Counting with Eight-Band Weights">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/EightBandWitnessCount/proof.en.pdf" aria-label="English PDF for Chen Witness Counting with Eight-Band Weights">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/EightBandWitnessCount/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，陈氏八区间权的见证计数不等式">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-subhalfshiftedprimeremainder">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SubhalfShiftedPrimeRemainder">A Shifted-Prime Remainder Below the Half Level<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">小于半水平的移位素数余项</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SubhalfShiftedPrimeRemainder/lean/Conjectures/Goldbach/WeakChenUnrestrictedComplementMass/SubhalfRemainder.lean" aria-label="Lean files for A Shifted-Prime Remainder Below the Half Level">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SubhalfShiftedPrimeRemainder/proof.en.pdf" aria-label="English PDF for A Shifted-Prime Remainder Below the Half Level">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SubhalfShiftedPrimeRemainder/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，小于半水平的移位素数余项">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-firstmarkedbandremainder">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/FirstMarkedBandRemainder">Remainders and Main-Term Replacement in Chen&#x27;s First Marked Band<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">陈氏第一标记带的余项与主量替换</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FirstMarkedBandRemainder/lean/Conjectures/Goldbach/WeakChenUnrestrictedComplementMass/FirstMarkedBand.lean" aria-label="Lean files for Remainders and Main-Term Replacement in Chen&#x27;s First Marked Band">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FirstMarkedBandRemainder/proof.en.pdf" aria-label="English PDF for Remainders and Main-Term Replacement in Chen&#x27;s First Marked Band">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FirstMarkedBandRemainder/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，陈氏第一标记带的余项与主量替换">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-firstsingletonarithmeticmain">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/FirstSingletonArithmeticMain">The Arithmetic Main Term for Chen&#x27;s First Singleton Band<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">陈氏第一带单标记的算术主项</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FirstSingletonArithmeticMain/lean/Conjectures/Goldbach/WeakChenUnrestrictedComplementMass/FirstSingleQuadrature.lean" aria-label="Lean files for The Arithmetic Main Term for Chen&#x27;s First Singleton Band">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FirstSingletonArithmeticMain/proof.en.pdf" aria-label="English PDF for The Arithmetic Main Term for Chen&#x27;s First Singleton Band">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FirstSingletonArithmeticMain/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，陈氏第一带单标记的算术主项">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-firstsingletondebitbound">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/FirstSingletonDebitBound">A Counting Bound for Chen&#x27;s First Singleton Debit<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">陈氏第一带单标记的真实计数上界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FirstSingletonDebitBound/lean/Conjectures/Goldbach/WeakChenUnrestrictedComplementMass/FirstSingleCount.lean" aria-label="Lean files for A Counting Bound for Chen&#x27;s First Singleton Debit">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FirstSingletonDebitBound/proof.en.pdf" aria-label="English PDF for A Counting Bound for Chen&#x27;s First Singleton Debit">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FirstSingletonDebitBound/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，陈氏第一带单标记的真实计数上界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-secondsingletonarithmeticmain">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SecondSingletonArithmeticMain">The Arithmetic Main Term for Chen&#x27;s Second Singleton Band<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">陈氏第二带单标记的算术主项</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SecondSingletonArithmeticMain/lean/Conjectures/Goldbach/WeakChenUnrestrictedComplementMass/SecondSingleQuadrature.lean" aria-label="Lean files for The Arithmetic Main Term for Chen&#x27;s Second Singleton Band">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SecondSingletonArithmeticMain/proof.en.pdf" aria-label="English PDF for The Arithmetic Main Term for Chen&#x27;s Second Singleton Band">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SecondSingletonArithmeticMain/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，陈氏第二带单标记的算术主项">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-secondsingletonsignedsieve">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SecondSingletonSignedSieve">A Rosser Upper-Sieve Bound with a Signed Remainder<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">保留带符号余项的 Rosser 上筛公式</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SecondSingletonSignedSieve/lean/Conjectures/Goldbach/WeakChenUnrestrictedComplementMass/SecondSingleSigned.lean" aria-label="Lean files for A Rosser Upper-Sieve Bound with a Signed Remainder">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SecondSingletonSignedSieve/proof.en.pdf" aria-label="English PDF for A Rosser Upper-Sieve Bound with a Signed Remainder">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SecondSingletonSignedSieve/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，保留带符号余项的 Rosser 上筛公式">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-verified">
+          <summary><span>Locally verified results</span><span class="quantity">8</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-portwangsquarefreeoccupationfactorialcount">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/PortWangSquarefreeOccupationFactorialCount">Factorial Multiplicity in Five-Band Squarefree Factorizations<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">五区间平方自由分解的阶乘重数</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/PortWangSquarefreeOccupationFactorialCount/lean/Conjectures/Goldbach/PortWangSquarefreeOccupationFactorialCount.lean" aria-label="Lean files for Factorial Multiplicity in Five-Band Squarefree Factorizations">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/PortWangSquarefreeOccupationFactorialCount/proof.en.pdf" aria-label="English PDF for Factorial Multiplicity in Five-Band Squarefree Factorizations">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/PortWangSquarefreeOccupationFactorialCount/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，五区间平方自由分解的阶乘重数">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-alpogeprobemarkedprimitiveloss">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/AlpogeProbeMarkedPrimitiveLoss">The Radical Under Common Scaling<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">标记素因子的公共缩放损失</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeMarkedPrimitiveLoss/lean/Conjectures/Goldbach/AlpogeProbeMarkedPrimitiveLoss.lean" aria-label="Lean files for The Radical Under Common Scaling">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeMarkedPrimitiveLoss/proof.en.pdf" aria-label="English PDF for The Radical Under Common Scaling">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeMarkedPrimitiveLoss/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，标记素因子的公共缩放损失">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-alpogeprobemarkedabundanttail">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/AlpogeProbeMarkedAbundantTail">A Tail Bound for Large Square Divisors<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">标记计数的大平方因子尾部</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeMarkedAbundantTail/lean/Conjectures/Goldbach/AlpogeProbeMarkedAbundantTail.lean" aria-label="Lean files for A Tail Bound for Large Square Divisors">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeMarkedAbundantTail/proof.en.pdf" aria-label="English PDF for A Tail Bound for Large Square Divisors">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeMarkedAbundantTail/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，标记计数的大平方因子尾部">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-alpogeprobeliftsingularfan">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/AlpogeProbeLiftSingularFan">Lifting a Singular Quadratic Root<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">奇异同余根的提升数</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeLiftSingularFan/lean/Conjectures/Goldbach/AlpogeProbeLiftSingularFan.lean" aria-label="Lean files for Lifting a Singular Quadratic Root">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeLiftSingularFan/proof.en.pdf" aria-label="English PDF for Lifting a Singular Quadratic Root">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeLiftSingularFan/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，奇异同余根的提升数">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-alpogeprobeliftrootcensus">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/AlpogeProbeLiftRootCensus">Counting Roots of a Quadratic Congruence Modulo Prime Powers<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">二次同余的素数幂模根数</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeLiftRootCensus/lean/Conjectures/Goldbach/AlpogeProbeLiftRootCensus.lean" aria-label="Lean files for Counting Roots of a Quadratic Congruence Modulo Prime Powers">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeLiftRootCensus/proof.en.pdf" aria-label="English PDF for Counting Roots of a Quadratic Congruence Modulo Prime Powers">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbeLiftRootCensus/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，二次同余的素数幂模根数">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-alpogeprobepairadditiveenergy">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/AlpogeProbePairAdditiveEnergy">An Additive Energy Bound for Goldbach Prime Pairs<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">素数对的加法能量上界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbePairAdditiveEnergy/lean/Conjectures/Goldbach/AlpogeProbePairAdditiveEnergy.lean" aria-label="Lean files for An Additive Energy Bound for Goldbach Prime Pairs">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbePairAdditiveEnergy/proof.en.pdf" aria-label="English PDF for An Additive Energy Bound for Goldbach Prime Pairs">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/AlpogeProbePairAdditiveEnergy/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，素数对的加法能量上界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-shortrelationslowerdensity">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/ShortRelationsLowerDensity">Lower Density of Good Times Under Short Relations<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">短整数关系约束下的好时间密度</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ShortRelationsLowerDensity/lean/Conjectures/LonelyRunner/ShortRelationsLowerDensity.lean" aria-label="Lean files for Lower Density of Good Times Under Short Relations">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ShortRelationsLowerDensity/proof.en.pdf" aria-label="English PDF for Lower Density of Good Times Under Short Relations">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ShortRelationsLowerDensity/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，短整数关系约束下的好时间密度">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-shortrelationcommonunitcoefficientbound">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/ShortRelationCommonUnitCoefficientBound">A Common-Unit Coefficient Bound from Short Relations<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">短关系下共同单位的系数上界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ShortRelationCommonUnitCoefficientBound/lean/Conjectures/LonelyRunner/ShortRelationCommonUnitCoefficientBound.lean" aria-label="Lean files for A Common-Unit Coefficient Bound from Short Relations">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ShortRelationCommonUnitCoefficientBound/proof.en.pdf" aria-label="English PDF for A Common-Unit Coefficient Bound from Short Relations">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ShortRelationCommonUnitCoefficientBound/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，短关系下共同单位的系数上界">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-strengthenings">
+          <summary><span>Locally verified strengthenings</span><span class="quantity">4</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-tighterhomogeneousdivisibilityreduction">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/TighterHomogeneousDivisibilityReduction">A Sharper Dimension Bound for Homogeneous Divisibility Reduction<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">齐次整除归约的改进维数界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/TighterHomogeneousDivisibilityReduction/lean/Tighter.lean" aria-label="Lean files for A Sharper Dimension Bound for Homogeneous Divisibility Reduction">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/TighterHomogeneousDivisibilityReduction/proof.en.pdf" aria-label="English PDF for A Sharper Dimension Bound for Homogeneous Divisibility Reduction">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/TighterHomogeneousDivisibilityReduction/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，齐次整除归约的改进维数界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-strongershortrelationslowerdensity">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/StrongerShortRelationsLowerDensity">Stronger Lower Bounds for the Density of Good Times<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">短关系好时间密度的加强界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/StrongerShortRelationsLowerDensity/lean/Stronger.lean" aria-label="Lean files for Stronger Lower Bounds for the Density of Good Times">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/StrongerShortRelationsLowerDensity/proof.en.pdf" aria-label="English PDF for Stronger Lower Bounds for the Density of Good Times">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/StrongerShortRelationsLowerDensity/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，短关系好时间密度的加强界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-pairenergyalln">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/PairEnergyAllN">An Additive Energy Bound Without a Parity Restriction<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">无需偶性假设的配对加法能量上界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/PairEnergyAllN/lean/AllN.lean" aria-label="Lean files for An Additive Energy Bound Without a Parity Restriction">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/PairEnergyAllN/proof.en.pdf" aria-label="English PDF for An Additive Energy Bound Without a Parity Restriction">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/PairEnergyAllN/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，无需偶性假设的配对加法能量上界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-shortrelationcommonunitcoefficientboundallprimes">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/ShortRelationCommonUnitCoefficientBoundAllPrimes">The Common-Unit Coefficient Bound for Every Prime Modulus<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">任意素数模下的共同单位系数上界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ShortRelationCommonUnitCoefficientBoundAllPrimes/lean/AllPrimes.lean" aria-label="Lean files for The Common-Unit Coefficient Bound for Every Prime Modulus">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ShortRelationCommonUnitCoefficientBoundAllPrimes/proof.en.pdf" aria-label="English PDF for The Common-Unit Coefficient Bound for Every Prime Modulus">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ShortRelationCommonUnitCoefficientBoundAllPrimes/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，任意素数模下的共同单位系数上界">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-independent">
+          <summary><span>Independent proofs checked by the platform kernel</span><span class="quantity">2</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-granvilleprimebanddistance">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/GranvillePrimeBandDistance">A Lower Bound for Granville&#x27;s Prime-Band Distance<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">Granville 素数区间的扭转距离下界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/GranvillePrimeBandDistance/lean/Conjectures/Goldbach/GranvillePrimeBandDistance.lean" aria-label="Lean files for A Lower Bound for Granville&#x27;s Prime-Band Distance">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/GranvillePrimeBandDistance/proof.en.pdf" aria-label="English PDF for A Lower Bound for Granville&#x27;s Prime-Band Distance">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/GranvillePrimeBandDistance/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，Granville 素数区间的扭转距离下界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-facesubgridclosedbadcount">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/FaceSubgridClosedBadCount">Counting Closed Bad-Arc Hits on a Face Subgrid<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">边界子格点上的闭坏弧计数</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FaceSubgridClosedBadCount/lean/Conjectures/LonelyRunner/FaceSubgridClosedBadCount.lean" aria-label="Lean files for Counting Closed Bad-Arc Hits on a Face Subgrid">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FaceSubgridClosedBadCount/proof.en.pdf" aria-label="English PDF for Counting Closed Bad-Arc Hits on a Face Subgrid">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FaceSubgridClosedBadCount/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，边界子格点上的闭坏弧计数">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-input">
+          <summary><span>Local reduction with a verified upstream input</span><span class="quantity">1</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-heathbrownartinfixedbaselimsup">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/HeathBrownArtinFixedBaseLimsup">A Fixed Base in the Three-Base Primitive Root Bound<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">三个底数中的固定原根底数</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeathBrownArtinFixedBaseLimsup/lean/Conjectures/Goldbach/HeathBrownArtinFixedBaseLimsup.lean" aria-label="Lean files for A Fixed Base in the Three-Base Primitive Root Bound">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeathBrownArtinFixedBaseLimsup/proof.en.pdf" aria-label="English PDF for A Fixed Base in the Three-Base Primitive Root Bound">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeathBrownArtinFixedBaseLimsup/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，三个底数中的固定原根底数">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-superseded">
+          <summary><span>Accepted independent proofs superseded by earlier submissions</span><span class="quantity">3</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-squarefreekloostermancommondivisor">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SquarefreeKloostermanCommonDivisor">A Common-Divisor Bound for Squarefree Kloosterman Sums<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">平方自由模数 Kloosterman 和的公因子界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SquarefreeKloostermanCommonDivisor/lean/Conjectures/Goldbach/SquarefreeKloostermanCommonDivisor.lean" aria-label="Lean files for A Common-Divisor Bound for Squarefree Kloosterman Sums">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SquarefreeKloostermanCommonDivisor/proof.en.pdf" aria-label="English PDF for A Common-Divisor Bound for Squarefree Kloosterman Sums">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SquarefreeKloostermanCommonDivisor/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，平方自由模数 Kloosterman 和的公因子界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-rationaltwistedgoldbachzerotest">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/RationalTwistedGoldbachZeroTest">A Zero Criterion for Rationally Twisted Goldbach Sums<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">有理相位加权哥德巴赫和的零点判据</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RationalTwistedGoldbachZeroTest/lean/Conjectures/Goldbach/RationalTwistedGoldbachZeroTest.lean" aria-label="Lean files for A Zero Criterion for Rationally Twisted Goldbach Sums">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RationalTwistedGoldbachZeroTest/proof.en.pdf" aria-label="English PDF for A Zero Criterion for Rationally Twisted Goldbach Sums">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RationalTwistedGoldbachZeroTest/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，有理相位加权哥德巴赫和的零点判据">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-redmovingcutoffgoldbachexceptions">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/RedMovingCutoffGoldbachExceptions">Goldbach Exceptions for a Moving Fourier Cutoff<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">可变 Fourier 截点的哥德巴赫例外集界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RedMovingCutoffGoldbachExceptions/lean/Conjectures/Goldbach/RedMovingCutoffGoldbachExceptions.lean" aria-label="Lean files for Goldbach Exceptions for a Moving Fourier Cutoff">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RedMovingCutoffGoldbachExceptions/proof.en.pdf" aria-label="English PDF for Goldbach Exceptions for a Moving Fourier Cutoff">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RedMovingCutoffGoldbachExceptions/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，可变 Fourier 截点的哥德巴赫例外集界">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-local">
+          <summary><span>Complete local proofs</span><span class="quantity">7</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-sparseelevenbinarygrid">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SparseElevenBinaryGrid">The Sparse Eleven-Coordinate Binary Grid<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">稀疏十一坐标二进制网格</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SparseElevenBinaryGrid/lean/Conjectures/LonelyRunner/SparseElevenBinaryGrid.lean" aria-label="Lean files for The Sparse Eleven-Coordinate Binary Grid">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SparseElevenBinaryGrid/proof.en.pdf" aria-label="English PDF for The Sparse Eleven-Coordinate Binary Grid">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SparseElevenBinaryGrid/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，稀疏十一坐标二进制网格">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-smoothtriplesoverlappenalty">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SmoothTriplesOverlapPenalty">A Finite Overlap Penalty for Consecutive Triples<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">连续三项乘积的有限重叠罚项</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SmoothTriplesOverlapPenalty/lean/Conjectures/Erdos/SmoothTriplesOverlapPenalty.lean" aria-label="Lean files for A Finite Overlap Penalty for Consecutive Triples">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SmoothTriplesOverlapPenalty/proof.en.pdf" aria-label="English PDF for A Finite Overlap Penalty for Consecutive Triples">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SmoothTriplesOverlapPenalty/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，连续三项乘积的有限重叠罚项">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-linniklogarithmicprivatesupport">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/LinnikLogarithmicPrivateSupport">Private Prime Support in Logarithmically Many Shifts<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">对数长度移位的私有素数支撑</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LinnikLogarithmicPrivateSupport/lean/Conjectures/Goldbach/LinnikLogarithmicPrivateSupport.lean" aria-label="Lean files for Private Prime Support in Logarithmically Many Shifts">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LinnikLogarithmicPrivateSupport/proof.en.pdf" aria-label="English PDF for Private Prime Support in Logarithmically Many Shifts">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LinnikLogarithmicPrivateSupport/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，对数长度移位的私有素数支撑">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-sidonadaptivemoduliresidueenergy">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SidonAdaptiveModuliResidueEnergy">Sidon Residue Energy with Adaptive Moduli<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">自适应模数下的 Sidon 余类能量</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SidonAdaptiveModuliResidueEnergy/lean/Conjectures/Erdos/SidonAdaptiveModuliResidueEnergy.lean" aria-label="Lean files for Sidon Residue Energy with Adaptive Moduli">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SidonAdaptiveModuliResidueEnergy/proof.en.pdf" aria-label="English PDF for Sidon Residue Energy with Adaptive Moduli">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SidonAdaptiveModuliResidueEnergy/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，自适应模数下的 Sidon 余类能量">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-consecutivedriftsadmitasafeseed">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/ConsecutiveDriftsAdmitASafeSeed">A Common Safe Seed for Two Consecutive Drifts<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">两个相邻漂移的共同安全种子</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ConsecutiveDriftsAdmitASafeSeed/lean/Conjectures/LonelyRunner/ConsecutiveDriftsAdmitASafeSeed.lean" aria-label="Lean files for A Common Safe Seed for Two Consecutive Drifts">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ConsecutiveDriftsAdmitASafeSeed/proof.en.pdf" aria-label="English PDF for A Common Safe Seed for Two Consecutive Drifts">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ConsecutiveDriftsAdmitASafeSeed/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，两个相邻漂移的共同安全种子">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-fiveprefixboundfordistinctundoubledstrips">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/FivePrefixBoundForDistinctUndoubledStrips">The Five-Strip Prefix Bound Modulo 443<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">模 443 的五行前缀覆盖上界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FivePrefixBoundForDistinctUndoubledStrips/lean/Conjectures/LonelyRunner/FivePrefixBoundForDistinctUndoubledStrips.lean" aria-label="Lean files for The Five-Strip Prefix Bound Modulo 443">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FivePrefixBoundForDistinctUndoubledStrips/proof.en.pdf" aria-label="English PDF for The Five-Strip Prefix Bound Modulo 443">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FivePrefixBoundForDistinctUndoubledStrips/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，模 443 的五行前缀覆盖上界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-lijiaminsevenorbitiff">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/LiJiaminSevenOrbitIff">The Orbit from Seven and Strong Goldbach<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">从 7 出发的轨道与强哥德巴赫猜想</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiJiaminSevenOrbitIff/lean/Conjectures/Goldbach/LiJiaminSevenOrbitIff.lean" aria-label="Lean files for The Orbit from Seven and Strong Goldbach">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiJiaminSevenOrbitIff/proof.en.pdf" aria-label="English PDF for The Orbit from Seven and Strong Goldbach">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiJiaminSevenOrbitIff/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，从 7 出发的轨道与强哥德巴赫猜想">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-proposed">
+          <summary><span>Local proofs of proposed statements</span><span class="quantity">11</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-liliusamplefourphaseextraction">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/LiLiuSampleFourPhaseExtraction">Four-Phase Extraction for a Complex Matrix<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">复双线性量的四相位提取</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuSampleFourPhaseExtraction/lean/Conjectures/Goldbach/LiLiuSampleFourPhaseExtraction.lean" aria-label="Lean files for Four-Phase Extraction for a Complex Matrix">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuSampleFourPhaseExtraction/proof.en.pdf" aria-label="English PDF for Four-Phase Extraction for a Complex Matrix">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuSampleFourPhaseExtraction/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，复双线性量的四相位提取">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-liliucimageenergytailbridge">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/LiLiuCImageEnergyTailBridge">Image Energy Controls a Hilbert Spectral Tail<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">像向量能量控制 Hilbert 谱尾</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuCImageEnergyTailBridge/lean/Conjectures/Goldbach/LiLiuCImageEnergyTailBridge.lean" aria-label="Lean files for Image Energy Controls a Hilbert Spectral Tail">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuCImageEnergyTailBridge/proof.en.pdf" aria-label="English PDF for Image Energy Controls a Hilbert Spectral Tail">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuCImageEnergyTailBridge/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，像向量能量控制 Hilbert 谱尾">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-liliuwindowrationalnormalresidual">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/LiLiuWindowRationalNormalResidual">The Rational Normal-Equation Residual<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">有理法方程的窗口残差恒等式</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuWindowRationalNormalResidual/lean/Conjectures/Goldbach/LiLiuWindowRationalNormalResidual.lean" aria-label="Lean files for The Rational Normal-Equation Residual">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuWindowRationalNormalResidual/proof.en.pdf" aria-label="English PDF for The Rational Normal-Equation Residual">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuWindowRationalNormalResidual/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，有理法方程的窗口残差恒等式">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-frontierpanprimepowercorrectiononelog">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/FrontierPanPrimePowerCorrectionOneLog">The Exact Chebyshev Gap Maximum and the Pan Prime-Power Correction<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">切比雪夫函数差的精确极值与 Pan 修正</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanPrimePowerCorrectionOneLog/lean/FrontierPanPrimePowerCorrectionOneLog.lean" aria-label="Lean files for The Exact Chebyshev Gap Maximum and the Pan Prime-Power Correction">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanPrimePowerCorrectionOneLog/proof.en.pdf" aria-label="English PDF for The Exact Chebyshev Gap Maximum and the Pan Prime-Power Correction">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanPrimePowerCorrectionOneLog/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，切比雪夫函数差的精确极值与 Pan 修正">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-frontierpanoddprimereflections">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/FrontierPanOddPrimeReflections">Odd-Part Prime Reflection in the Pan Sum<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">Pan 奇数部分的素数反射公式</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanOddPrimeReflections/lean/FrontierPanOddPrimeReflections.lean" aria-label="Lean files for Odd-Part Prime Reflection in the Pan Sum">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanOddPrimeReflections/proof.en.pdf" aria-label="English PDF for Odd-Part Prime Reflection in the Pan Sum">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanOddPrimeReflections/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，Pan 奇数部分的素数反射公式">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-frontierpanpositivesignedtails">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/FrontierPanPositiveSignedTails">Signed Pan Tails at Positive Parameters<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">正参数 Pan 尾和的带符号等价式</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanPositiveSignedTails/lean/FrontierPanPositiveSignedTails.lean" aria-label="Lean files for Signed Pan Tails at Positive Parameters">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanPositiveSignedTails/proof.en.pdf" aria-label="English PDF for Signed Pan Tails at Positive Parameters">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanPositiveSignedTails/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，正参数 Pan 尾和的带符号等价式">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-gn45laddercubicbound">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/Gn45LadderCubicBound">A Cubic Lower Bound for the GN45 Ladder Recurrence<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">GN45 梯形板递推的三次下界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderCubicBound/lean/Gn45LadderCubicBound.lean" aria-label="Lean files for A Cubic Lower Bound for the GN45 Ladder Recurrence">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderCubicBound/proof.en.pdf" aria-label="English PDF for A Cubic Lower Bound for the GN45 Ladder Recurrence">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderCubicBound/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，GN45 梯形板递推的三次下界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-gn45laddermeansquaretransfer">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/Gn45LadderMeanSquareTransfer">Transferring a Dyadic Mean Square to GN45 Failure Counts<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">GN45 倍区间均方到梯形板失败数</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderMeanSquareTransfer/lean/Gn45LadderMeanSquareTransfer.lean" aria-label="Lean files for Transferring a Dyadic Mean Square to GN45 Failure Counts">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderMeanSquareTransfer/proof.en.pdf" aria-label="English PDF for Transferring a Dyadic Mean Square to GN45 Failure Counts">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderMeanSquareTransfer/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，GN45 倍区间均方到梯形板失败数">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-gn45ladderprimecount">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/Gn45LadderPrimeCount">Counting Successful GN45 Centers from Prime Counts<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">由素数个数控制 GN45 成功中心数</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderPrimeCount/lean/Gn45LadderPrimeCount.lean" aria-label="Lean files for Counting Successful GN45 Centers from Prime Counts">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderPrimeCount/proof.en.pdf" aria-label="English PDF for Counting Successful GN45 Centers from Prime Counts">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderPrimeCount/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，由素数个数控制 GN45 成功中心数">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-gn45laddersingularproduct">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/Gn45LadderSingularProduct">The Singular-Series Product in a GN45 Window<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">GN45 窗口奇异级数乘积</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderSingularProduct/lean/Gn45LadderSingularProduct.lean" aria-label="Lean files for The Singular-Series Product in a GN45 Window">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderSingularProduct/proof.en.pdf" aria-label="English PDF for The Singular-Series Product in a GN45 Window">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45LadderSingularProduct/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，GN45 窗口奇异级数乘积">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-gn45nearbyprimesum">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/Gn45NearbyPrimeSum">A Successful GN45 Center Near a Prime Sum<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">已有素数和附近的 GN45 成功中心</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45NearbyPrimeSum/lean/Gn45NearbyPrimeSum.lean" aria-label="Lean files for A Successful GN45 Center Near a Prime Sum">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45NearbyPrimeSum/proof.en.pdf" aria-label="English PDF for A Successful GN45 Center Near a Prime Sum">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45NearbyPrimeSum/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，已有素数和附近的 GN45 成功中心">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-partial">
+          <summary><span>Verified partial results</span><span class="quantity">9</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-weakchenli2026s2sievelower">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/WeakChenLi2026S2SieveLower">Li&#x27;s S2 Lower Bound and the High-Modulus Input<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">李氏 S2 原筛集下界与高模数缺口</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/WeakChenLi2026S2SieveLower/lean/LiS2Direct.lean" aria-label="Lean files for Li&#x27;s S2 Lower Bound and the High-Modulus Input">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/WeakChenLi2026S2SieveLower/proof.en.pdf" aria-label="English PDF for Li&#x27;s S2 Lower Bound and the High-Modulus Input">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/WeakChenLi2026S2SieveLower/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，李氏 S2 原筛集下界与高模数缺口">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-tm18branchaudit">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/Tm18BranchAudit">Branch and Reachability Checks for an 18-State Candidate<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">十八态机候选的分支与不可达性核查</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Tm18BranchAudit/lean/Tm18BranchAudit.lean" aria-label="Lean files for Branch and Reachability Checks for an 18-State Candidate">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Tm18BranchAudit/proof.en.pdf" aria-label="English PDF for Branch and Reachability Checks for an 18-State Candidate">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Tm18BranchAudit/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，十八态机候选的分支与不可达性核查">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-surplusaffinemixedleft">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SurplusAffineMixedLeft">Cutoff Replacement in the Left Affine Mixed Term<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">仿射左混合项的换截点归约</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SurplusAffineMixedLeft/lean/Conjectures/Goldbach/SurplusAffineMixedLeft.lean" aria-label="Lean files for Cutoff Replacement in the Left Affine Mixed Term">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SurplusAffineMixedLeft/proof.en.pdf" aria-label="English PDF for Cutoff Replacement in the Left Affine Mixed Term">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SurplusAffineMixedLeft/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，仿射左混合项的换截点归约">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-dswstepcuspshortblock">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/DswStepCuspShortBlock">Boundary Reduction for the DSW Short-Frequency Kernel<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">DSW 短频率乘积核的边界归约</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/DswStepCuspShortBlock/lean/ProductBoundary.lean" aria-label="Lean files for Boundary Reduction for the DSW Short-Frequency Kernel">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/DswStepCuspShortBlock/proof.en.pdf" aria-label="English PDF for Boundary Reduction for the DSW Short-Frequency Kernel">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/DswStepCuspShortBlock/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，DSW 短频率乘积核的边界归约">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-bmorpsiperqsmall">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/BmorPsiPerQSmall">The BMOR Small-Modulus Bound: Certified Ranges and the Full Entry<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">BMOR 小模数误差的严格有限段及闭合入口</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorPsiPerQSmall/lean/Conjectures/Goldbach/BmorPsiPerQSmall.lean" aria-label="Lean files for The BMOR Small-Modulus Bound: Certified Ranges and the Full Entry">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorPsiPerQSmall/proof.en.pdf" aria-label="English PDF for The BMOR Small-Modulus Bound: Certified Ranges and the Full Entry">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorPsiPerQSmall/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，BMOR 小模数误差的严格有限段及闭合入口">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-bklnwtable8rowbounds">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/BklnwTable8RowBounds">BKLNW Table 8: Zero Disks and the Last Forty-Nine Rows<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">BKLNW 表 8 的零点圆盘证书与后四十九行</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BklnwTable8RowBounds/lean/Delivery.lean" aria-label="Lean files for BKLNW Table 8: Zero Disks and the Last Forty-Nine Rows">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BklnwTable8RowBounds/proof.en.pdf" aria-label="English PDF for BKLNW Table 8: Zero Disks and the Last Forty-Nine Rows">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BklnwTable8RowBounds/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，BKLNW 表 8 的零点圆盘证书与后四十九行">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-sixpaircorrelationexceptionalset">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SixPairCorrelationExceptionalSet">A Common Exceptional Set for Six Deep-Arc Correlations<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">六项深弧相关的共同例外集</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SixPairCorrelationExceptionalSet/lean/SixPairs.lean" aria-label="Lean files for A Common Exceptional Set for Six Deep-Arc Correlations">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SixPairCorrelationExceptionalSet/proof.en.pdf" aria-label="English PDF for A Common Exceptional Set for Six Deep-Arc Correlations">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SixPairCorrelationExceptionalSet/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，六项深弧相关的共同例外集">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-heckemomentshadow">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/HeckeMomentShadow">TH-8002 Exact Moment Weights and Unconditional Exception Bounds<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">TH-8002 精确矩配权及无条件例外集</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeckeMomentShadow/lean/WeightDelta.lean" aria-label="Lean files for TH-8002 Exact Moment Weights and Unconditional Exception Bounds">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeckeMomentShadow/proof.en.pdf" aria-label="English PDF for TH-8002 Exact Moment Weights and Unconditional Exception Bounds">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeckeMomentShadow/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，TH-8002 精确矩配权及无条件例外集">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-tmgoldbach17blanksearch">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/TmGoldbach17BlankSearch">Two-Step Cycles of a 17-State Blank-Tape Machine<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">十七态空带两步循环与哥德巴赫反例</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/TmGoldbach17BlankSearch/lean/Cycle17.lean" aria-label="Lean files for Two-Step Cycles of a 17-State Blank-Tape Machine">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/TmGoldbach17BlankSearch/proof.en.pdf" aria-label="English PDF for Two-Step Cycles of a 17-State Blank-Tape Machine">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/TmGoldbach17BlankSearch/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，十七态空带两步循环与哥德巴赫反例">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-finite">
+          <summary><span>Finite ranges with computational checks</span><span class="quantity">4</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-buthetable1rowbounds">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/ButheTable1RowBounds">Büthe Table 1: Jump-Point Reduction and the First Sixteen Rows<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">Büthe 表 1 的跳点归约与前十六行</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ButheTable1RowBounds/lean/TableReduction.lean" aria-label="Lean files for Büthe Table 1: Jump-Point Reduction and the First Sixteen Rows">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ButheTable1RowBounds/proof.en.pdf" aria-label="English PDF for Büthe Table 1: Jump-Point Reduction and the First Sixteen Rows">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/ButheTable1RowBounds/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，Büthe 表 1 的跳点归约与前十六行">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-bmorthm19psisqrt">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/BmorThm19PsiSqrt">The Sharp Square-Root Constant for Chebyshev Errors in Progressions<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">算术级数切比雪夫误差的最优平方根常数</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorThm19PsiSqrt/lean/Conjectures/Goldbach/BmorSqrtInitialMillion.lean" aria-label="Lean files for The Sharp Square-Root Constant for Chebyshev Errors in Progressions">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorThm19PsiSqrt/proof.en.pdf" aria-label="English PDF for The Sharp Square-Root Constant for Chebyshev Errors in Progressions">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorThm19PsiSqrt/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，算术级数切比雪夫误差的最优平方根常数">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-gn45certifiedfiniteinterval">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/Gn45CertifiedFiniteInterval">Kernel Certificates for the First 1,015,746 GN45 Centers<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">GN45 三题在首 1015746 个偶数上的内核证明</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45CertifiedFiniteInterval/lean/Attach3.lean" aria-label="Lean files for Kernel Certificates for the First 1,015,746 GN45 Centers">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45CertifiedFiniteInterval/proof.en.pdf" aria-label="English PDF for Kernel Certificates for the First 1,015,746 GN45 Centers">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45CertifiedFiniteInterval/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，GN45 三题在首 1015746 个偶数上的内核证明">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-weightedlegendreprimecounts">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/WeightedLegendrePrimeCounts">An Independent Quotient Recurrence for Prime Counts and Chebyshev Functions<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">商值递推独立核验素数计数和切比雪夫函数</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/WeightedLegendrePrimeCounts/lean/WeightedLegendre.lean" aria-label="Lean files for An Independent Quotient Recurrence for Prime Counts and Chebyshev Functions">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/WeightedLegendrePrimeCounts/proof.en.pdf" aria-label="English PDF for An Independent Quotient Recurrence for Prime Counts and Chebyshev Functions">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/WeightedLegendrePrimeCounts/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，商值递推独立核验素数计数和切比雪夫函数">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-conditional">
+          <summary><span>Reductions with explicit hypotheses</span><span class="quantity">16</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-liliusplitcenteredtwolosstransfer">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/LiLiuSplitCenteredTwoLossTransfer">Transfer of Two Centered Twist Losses<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">两个中心化扭曲损失的传递</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuSplitCenteredTwoLossTransfer/lean/Conjectures/Goldbach/LiLiuSplitCenteredTwoLossTransfer.lean" aria-label="Lean files for Transfer of Two Centered Twist Losses">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuSplitCenteredTwoLossTransfer/proof.en.pdf" aria-label="English PDF for Transfer of Two Centered Twist Losses">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuSplitCenteredTwoLossTransfer/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，两个中心化扭曲损失的传递">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-buchstabpairbreduction">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/BuchstabPairBReduction">The Fifteen-Component Buchstab Pair-B Reduction<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">Buchstab 双标记 B 项的十五分量归约</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BuchstabPairBReduction/lean/BuchstabPairBReduction.lean" aria-label="Lean files for The Fifteen-Component Buchstab Pair-B Reduction">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BuchstabPairBReduction/proof.en.pdf" aria-label="English PDF for The Fifteen-Component Buchstab Pair-B Reduction">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BuchstabPairBReduction/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，Buchstab 双标记 B 项的十五分量归约">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-roughsixcommonbudget">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/RoughSixCommonBudget">A Common Rough-Factor Error Budget and a Six-Input Lower Bound<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">粗因子层共同例外项与六输入净下界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RoughSixCommonBudget/lean/RoughSix.lean" aria-label="Lean files for A Common Rough-Factor Error Budget and a Six-Input Lower Bound">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RoughSixCommonBudget/proof.en.pdf" aria-label="English PDF for A Common Rough-Factor Error Budget and a Six-Input Lower Bound">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RoughSixCommonBudget/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，粗因子层共同例外项与六输入净下界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-roughshiftexceptionalset">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/RoughShiftExceptionalSet">Two-Block Rough Shifts and the Exceptional-Set Input<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">粗合数平移的两段构造与例外集条件</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RoughShiftExceptionalSet/lean/ExplicitBands.lean" aria-label="Lean files for Two-Block Rough Shifts and the Exceptional-Set Input">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RoughShiftExceptionalSet/proof.en.pdf" aria-label="English PDF for Two-Block Rough Shifts and the Exceptional-Set Input">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/RoughShiftExceptionalSet/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，粗合数平移的两段构造与例外集条件">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-bmorthm11psiblanket">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/BmorThm11PsiBlanket">The BMOR Blanket Bound and Its Finite-to-Analytic Joins<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">BMOR 覆盖界的解析尾段与中模数拼接</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorThm11PsiBlanket/lean/CombinedEstimate.lean" aria-label="Lean files for The BMOR Blanket Bound and Its Finite-to-Analytic Joins">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorThm11PsiBlanket/proof.en.pdf" aria-label="English PDF for The BMOR Blanket Bound and Its Finite-to-Analytic Joins">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorThm11PsiBlanket/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，BMOR 覆盖界的解析尾段与中模数拼接">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-bmorvariablewidthsmoothing">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/BmorVariableWidthSmoothing">A Progression Error Bound with Variable Smoothing Width<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">可变平滑宽度的算术级数误差界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorVariableWidthSmoothing/lean/TwoResults.lean" aria-label="Lean files for A Progression Error Bound with Variable Smoothing Width">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorVariableWidthSmoothing/proof.en.pdf" aria-label="English PDF for A Progression Error Bound with Variable Smoothing Width">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/BmorVariableWidthSmoothing/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，可变平滑宽度的算术级数误差界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-liliurampfloor">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/LiLiuRampFloor">The Main Term in the Li–Liu Short-Divisor Ramp<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">李–刘短除数斜坡的主项下界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuRampFloor/lean/RampApplied.lean" aria-label="Lean files for The Main Term in the Li–Liu Short-Divisor Ramp">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuRampFloor/proof.en.pdf" aria-label="English PDF for The Main Term in the Li–Liu Short-Divisor Ramp">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/LiLiuRampFloor/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，李–刘短除数斜坡的主项下界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-b12frozenwidelambdacorrection">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/B12FrozenWideLambdaCorrection">Discrete Matrix Estimates for the B12 Wide-Arc Correction<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">B12 宽弧修正的离散矩阵估计</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/B12FrozenWideLambdaCorrection/lean/Energy.lean" aria-label="Lean files for Discrete Matrix Estimates for the B12 Wide-Arc Correction">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/B12FrozenWideLambdaCorrection/proof.en.pdf" aria-label="English PDF for Discrete Matrix Estimates for the B12 Wide-Arc Correction">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/B12FrozenWideLambdaCorrection/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，B12 宽弧修正的离散矩阵估计">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-b12centeredboundarybilateralresidual">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/B12CenteredBoundaryBilateralResidual">An Exceptional-Set Bound for the B12 Bilateral Residual<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">B12 双侧中心化边界残项的例外集界</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/B12CenteredBoundaryBilateralResidual/lean/FrozenInputs.lean" aria-label="Lean files for An Exceptional-Set Bound for the B12 Bilateral Residual">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/B12CenteredBoundaryBilateralResidual/proof.en.pdf" aria-label="English PDF for An Exceptional-Set Bound for the B12 Bilateral Residual">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/B12CenteredBoundaryBilateralResidual/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，B12 双侧中心化边界残项的例外集界">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-frontierpanw1pointwiseonesided">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/FrontierPanW1PointwiseOneSided">The Pan W1 Half-Cutoff Equivalence and a Common Exceptional Set<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">Pan W1 的半截断等价及共同例外集</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanW1PointwiseOneSided/lean/PanRare.lean" aria-label="Lean files for The Pan W1 Half-Cutoff Equivalence and a Common Exceptional Set">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanW1PointwiseOneSided/proof.en.pdf" aria-label="English PDF for The Pan W1 Half-Cutoff Equivalence and a Common Exceptional Set">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/FrontierPanW1PointwiseOneSided/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，Pan W1 的半截断等价及共同例外集">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-goldbachweightedmeansquare">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/GoldbachWeightedMeanSquare">A Mean-Square Goldbach Estimate and the Full Euler Product<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">哥德巴赫表示的均方误差与完整欧拉乘积</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/GoldbachWeightedMeanSquare/lean/GoldbachMean.lean" aria-label="Lean files for A Mean-Square Goldbach Estimate and the Full Euler Product">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/GoldbachWeightedMeanSquare/proof.en.pdf" aria-label="English PDF for A Mean-Square Goldbach Estimate and the Full Euler Product">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/GoldbachWeightedMeanSquare/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，哥德巴赫表示的均方误差与完整欧拉乘积">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-gn45evensetdisc">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/Gn45EvenSetDisc">The GN45 Disk: A Finite Coefficient Test and the Pan Interface<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">GN45 复圆盘的有限系数判据与 Pan 接口</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45EvenSetDisc/lean/DiscReduction.lean" aria-label="Lean files for The GN45 Disk: A Finite Coefficient Test and the Pan Interface">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45EvenSetDisc/proof.en.pdf" aria-label="English PDF for The GN45 Disk: A Finite Coefficient Test and the Pan Interface">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45EvenSetDisc/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，GN45 复圆盘的有限系数判据与 Pan 接口">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-gn45coloredladderfreeenergy">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/Gn45ColoredLadderFreeEnergy">Success Counts and a Failure Set for the GN45 Colored Ladder<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">GN45 彩色梯形板的成功计数与失败集合</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45ColoredLadderFreeEnergy/lean/LadderExplicitCount.lean" aria-label="Lean files for Success Counts and a Failure Set for the GN45 Colored Ladder">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45ColoredLadderFreeEnergy/proof.en.pdf" aria-label="English PDF for Success Counts and a Failure Set for the GN45 Colored Ladder">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45ColoredLadderFreeEnergy/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，GN45 彩色梯形板的成功计数与失败集合">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-gn45dampedrealrootedwindow">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/Gn45DampedRealRootedWindow">Negative Real Roots for the GN45 Damped Window<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">GN45 阻尼多项式的负实根判据</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45DampedRealRootedWindow/lean/DampedCriterion.lean" aria-label="Lean files for Negative Real Roots for the GN45 Damped Window">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45DampedRealRootedWindow/proof.en.pdf" aria-label="English PDF for Negative Real Roots for the GN45 Damped Window">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/Gn45DampedRealRootedWindow/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，GN45 阻尼多项式的负实根判据">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-heckesignedresidual">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/HeckeSignedResidual">TH-8003 Signed Residuals with Five Fixed Symmetric Powers<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">TH-8003 五个固定次数的双侧符号归约</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeckeSignedResidual/lean/FiberFinal.lean" aria-label="Lean files for TH-8003 Signed Residuals with Five Fixed Symmetric Powers">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeckeSignedResidual/proof.en.pdf" aria-label="English PDF for TH-8003 Signed Residuals with Five Fixed Symmetric Powers">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeckeSignedResidual/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，TH-8003 五个固定次数的双侧符号归约">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-heckesmallmodulusprefixreduction">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/HeckeSmallModulusPrefixReduction">Three Consequences of the Hecke Small-Modulus Sign Prefix<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">Hecke 小模数符号前缀到三条结论的归约</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeckeSmallModulusPrefixReduction/lean/FiberChain.lean" aria-label="Lean files for Three Consequences of the Hecke Small-Modulus Sign Prefix">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeckeSmallModulusPrefixReduction/proof.en.pdf" aria-label="English PDF for Three Consequences of the Hecke Small-Modulus Sign Prefix">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/HeckeSmallModulusPrefixReduction/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，Hecke 小模数符号前缀到三条结论的归约">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+        <details class="subject" id="goldbach-revised">
+          <summary><span>Rejected submissions with local import fixes</span><span class="quantity">2</span></summary>
+          <ol class="entries propositions">
+            <li id="gb-surplusaffineidentity">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SurplusAffineIdentity">The Six-Term Affine Surplus Identity<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">仿射剩余的六项恒等式</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SurplusAffineIdentity/lean/Conjectures/Goldbach/SurplusAffineIdentity.lean" aria-label="Lean files for The Six-Term Affine Surplus Identity">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SurplusAffineIdentity/proof.en.pdf" aria-label="English PDF for The Six-Term Affine Surplus Identity">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SurplusAffineIdentity/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，仿射剩余的六项恒等式">中文 PDF</a>
+              </div>
+            </li>
+            <li id="gb-surplusaffinetransfer">
+              <h3><a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/tree/main/SurplusAffineTransfer">From the Affine Identity to a One-Sided Surplus Bound<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+              <p class="translation" lang="zh-Hans">仿射恒等式到剩余界的单侧传递</p>
+              <div class="links">
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SurplusAffineTransfer/lean/Conjectures/Goldbach/SurplusAffineTransfer.lean" aria-label="Lean files for From the Affine Identity to a One-Sided Surplus Bound">Lean</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SurplusAffineTransfer/proof.en.pdf" aria-label="English PDF for From the Affine Identity to a One-Sided Surplus Bound">English PDF</a>
+                <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes/blob/main/SurplusAffineTransfer/proof.pdf" lang="zh-Hans" aria-label="中文 PDF，仿射恒等式到剩余界的单侧传递">中文 PDF</a>
+              </div>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <div class="archive-notes">
+        <p>Each repository records the sources and contributor credits for its results. Codex assisted with formalization, verification and preparation of the notes.</p>
+        <a href="#top">Back to the index</a>
+      </div>
+    </main>
+  </div>
+
+  <footer class="wrap">
+    <span>© 2026 Yixi Wang</span>
+    <a href="https://github.com/EthyleneC2H4/ethylenec2h4.github.io">Site source</a>
+    <a href="#top">Back to top<svg class="up" aria-hidden="true"><use href="#up"/></svg></a>
+  </footer>
+</body>
+</html>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yixi Wang (王艺羲) · C2H4</title>
   <meta name="author" content="Yixi Wang">
-  <meta name="description" content="Yixi Wang (王艺羲), also known as C2H4. Projects in coding agents, agent evaluation, graph learning and formal proofs. National University of Singapore and Nanjing University.">
+  <meta name="description" content="Yixi Wang (王艺羲), also known as C2H4. Formal mathematics in Lean, BlueCode, graph learning, LLM self-study and V2X cooperative perception. National University of Singapore and Nanjing University.">
   <meta name="theme-color" content="#ffffff">
   <meta name="color-scheme" content="light">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Yixi Wang">
   <meta property="og:title" content="Yixi Wang (王艺羲) · C2H4">
-  <meta property="og:description" content="Coding agents, evaluation, graph learning and formal proofs. Selected projects and open-source contributions.">
+  <meta property="og:description" content="Lean proofs, coding agent tools, graph neural networks, LLM study materials and cooperative perception.">
   <meta property="og:url" content="https://ethylenec2h4.github.io/">
   <meta property="og:image" content="https://ethylenec2h4.github.io/assets/images/c2h4.jpg">
   <meta property="og:image:alt" content="Yixi Wang’s GitHub avatar">
@@ -33,7 +33,7 @@
         {"@type":"CollegeOrUniversity","name":"National University of Singapore","url":"https://www.nus.edu.sg/"},
         {"@type":"CollegeOrUniversity","name":"Nanjing University","url":"https://www.nju.edu.cn/en/"}
       ],
-      "knowsAbout": ["AI agents", "Software engineering", "Graph neural networks", "Formal verification"]
+      "knowsAbout": ["Lean theorem proving", "Language models", "Graph neural networks", "Cooperative perception"]
     }
   </script>
 </head>
@@ -62,6 +62,7 @@
         <a href="#about">About</a>
         <a href="#education">Education</a>
         <a href="#projects">Projects</a>
+        <a href="proofs/">Proofs</a>
         <a href="#open-source">Open source</a>
       </nav>
     </div>
@@ -79,8 +80,8 @@
     <main>
       <section id="about" aria-labelledby="about-title" tabindex="-1">
         <h2 id="about-title">About</h2>
-        <p>I build <a href="#codeyx">coding agents</a> and tools to <a href="#agent-lens">evaluate them</a>. I study what agents need to remember during long tasks and how to tell a regression from an unlucky run.</p>
-        <p>I also work on <a href="#heterodrivergnn">graph models for ranking cancer genes</a> and <a href="#opengoat">formal proofs in Lean</a>.</p>
+        <p>I contribute to <a href="#open-math-agents">Open Math Agents</a> and write <a href="proofs/">Lean proofs</a> with notes in English and Chinese. I also build <a href="#bluecode">BlueCode</a> to help coding agents retrieve earlier tool results.</p>
+        <p>My other work covers <a href="#heterodrivergnn">graph neural networks</a>, <a href="#llm">LLM self-study</a> and <a href="#v2x">V2X perception</a>.</p>
       </section>
 
       <section id="education" aria-labelledby="edu-title">
@@ -111,35 +112,36 @@
           <a class="all" href="https://github.com/EthyleneC2H4?tab=repositories">All repositories<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a>
         </div>
 
-        <article class="work" id="agent-lens">
-          <img class="preview" src="assets/images/agent-lens.svg" width="360" height="224" alt="Across five tasks, the baseline passed 22 of 40 trials and the deliberately degraded candidate passed none.">
+        <article class="work" id="open-math-agents">
+          <img class="preview" src="assets/images/open-math.svg" width="360" height="224" alt="The Lean reduction of A366724 derives the target statement from three hypotheses, H1, H2 and H3.">
           <div class="work-copy">
-            <h3><a href="https://github.com/EthyleneC2H4/agent-lens">AgentLens<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
-            <p>AgentLens compares repeated runs of an AI agent. I used the same five regressions to show when CI should warn and when it should fail.</p>
+            <h3><a href="https://github.com/lefttosolve2/open-math-agents">Open Math Agents<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p>I worked on three integer sequences in Lean 4. The merged contributions include a proof about prime remainders, a reduction and a finite check.</p>
             <div class="links">
-              <a href="https://github.com/EthyleneC2H4/agent-lens/pull/1#issuecomment-5421281745">Observe · PR #1</a>
-              <a href="https://github.com/EthyleneC2H4/agent-lens/pull/2#issuecomment-5421282730">Block · PR #2</a>
+              <a href="proofs/#open-math-agents">My three contributions</a>
+              <a href="#open-source">Merged PRs</a>
             </div>
           </div>
         </article>
 
-        <article class="work" id="codeyx">
-          <img class="preview" src="assets/images/codeyx.svg" width="360" height="224" alt="A terminal session showing the planning mode of CodeYX.">
+        <article class="work" id="bluecode">
+          <img class="preview" src="assets/images/bluecode.svg" width="360" height="224" alt="Combining output compression and retrieval cut cumulative input from 582,501 to 338,584 tokens in an offline replay.">
           <div class="work-copy">
-            <h3><a href="https://github.com/EthyleneC2H4/CodeYX">CodeYX<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
-            <p>A Python coding agent for the terminal. Review its plan before deciding which file edits and shell commands to allow.</p>
+            <h3><a href="https://github.com/EthyleneC2H4/Bluecode">BlueCode<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p>An OpenCode plugin that compresses tool output and retrieves earlier context. In an offline replay of 11 examples, it reduced input tokens by 41.87%.</p>
             <div class="links">
-              <a href="https://github.com/EthyleneC2H4/CodeYX/blob/main/docs/guide.md">User guide</a>
-              <a href="https://github.com/EthyleneC2H4/CodeYX/blob/main/codeyx/permissions/modes.py">Permission rules</a>
+              <a href="https://github.com/EthyleneC2H4/Bluecode/blob/main/docs/architecture.md">Architecture</a>
+              <a href="https://github.com/EthyleneC2H4/Bluecode/blob/main/docs/headroom-retention.md">Replay study</a>
+              <a href="https://github.com/EthyleneC2H4/Bluecode/blob/main/packages/eval/retention-results/confirmed-query-only-1.json">Raw data</a>
             </div>
           </div>
         </article>
 
         <article class="work" id="heterodrivergnn">
-          <img class="preview" loading="lazy" src="assets/images/graph.svg" width="360" height="224" alt="Illustration of connected nodes across layers of a graph.">
+          <img class="preview" loading="lazy" src="assets/images/graph.svg" width="360" height="224" alt="Genes connected by different edges across layers of a protein interaction graph.">
           <div class="work-copy">
             <h3><a href="https://github.com/EthyleneC2H4/HeteroDriverGNN">HeteroDriverGNN<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
-            <p>How does a learned gate change cancer gene rankings? I compared models across six protein interaction networks using matched data splits.</p>
+            <p>Can a learned gate improve cancer gene rankings? I compared graph neural networks across six protein interaction networks using the same ten data splits.</p>
             <div class="links">
               <a href="https://github.com/EthyleneC2H4/HeteroDriverGNN#repeated-evaluation">Results</a>
               <a href="https://github.com/EthyleneC2H4/HeteroDriverGNN/tree/main/results/repeated">Reproduction guide</a>
@@ -147,38 +149,43 @@
           </div>
         </article>
 
-        <article class="work" id="opengoat">
-          <img class="preview" loading="lazy" src="assets/images/lean.svg" width="360" height="224" alt="A supporting bound from the circuit-counting proof, n squared is at most two to the power n for n at least four.">
+        <article class="work" id="proof-archives">
+          <img class="preview" loading="lazy" src="assets/images/lean.svg" width="360" height="224" alt="A lemma in the circuit-counting proof. For n at least four, n squared is at most two to the power n.">
           <div class="work-copy">
-            <h3><a href="https://github.com/EthyleneC2H4/opengoat-proofs">OpenGoat proofs<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
-            <p>A collection of 29 verified Lean proofs for individual problems in OpenGoat’s P vs NP project. Each proof has a walkthrough in English and Chinese.</p>
+            <h3><a href="proofs/">Lean proof archives<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p>I keep Lean files alongside walkthroughs in English and Chinese. The proof index separates published results, local checks and open questions.</p>
             <div class="links">
-              <a href="https://github.com/EthyleneC2H4/opengoat-proofs#proposition-index">Proof index</a>
-              <a href="https://github.com/EthyleneC2H4/opengoat-proofs/blob/main/README.zh-CN.md" lang="zh-Hans">中文说明</a>
+              <a href="https://github.com/EthyleneC2H4/left-to-solve-proofs">Left to Solve</a>
+              <a id="opengoat" href="https://github.com/EthyleneC2H4/opengoat-proofs">OpenGoat</a>
+              <a href="https://github.com/EthyleneC2H4/goldbach-proof-notes">Goldbach</a>
+              <a href="proofs/">All entries</a>
             </div>
           </div>
         </article>
 
-        <article class="work" id="bluecode">
-          <img class="preview" loading="lazy" src="assets/images/bluecode.svg" width="360" height="224" alt="The combined configuration used 41.87% fewer input tokens than the uncompressed baseline in offline replay.">
+        <article class="work" id="llm">
+          <img class="preview" loading="lazy" src="assets/images/llm-systems.svg" width="360" height="224" alt="Week 1 covers next-token prediction, week 9 studies the KV cache and week 12 measures performance under load.">
           <div class="work-copy">
-            <h3><a href="https://github.com/EthyleneC2H4/Bluecode">BlueCode<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
-            <p>An OpenCode plugin that compresses tool output and retrieves earlier context. Together, these features cut input tokens by 41.87% in an offline replay of 11 examples.</p>
+            <h3><a href="https://github.com/EthyleneC2H4/LLM-Infra-12Weeks">LLM systems in 12 weeks<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p>A Chinese self-study guide with 48 lessons. Train a small Transformer in PyTorch, explore KV caching and measure latency in a streaming service.</p>
             <div class="links">
-              <a href="https://github.com/EthyleneC2H4/Bluecode/blob/main/docs/architecture.md">Architecture</a>
-              <a href="https://github.com/EthyleneC2H4/Bluecode/blob/main/docs/headroom-retention.md">Replay study</a>
+              <a href="https://ethylenec2h4.github.io/LLM-Infra-12Weeks/">Online guide</a>
+              <a href="https://github.com/EthyleneC2H4/LLM-Infra-12Weeks/tree/main/labs">Labs</a>
+              <a id="transformer" href="https://github.com/EthyleneC2H4/transformer-from-scratch-zh">Transformer from scratch</a>
+              <a href="https://github.com/EthyleneC2H4/agentrl-lab">AgentRL</a>
             </div>
           </div>
         </article>
 
-        <article class="work" id="transformer">
-          <img class="preview" loading="lazy" src="assets/images/training.svg" width="360" height="224" alt="Training loss falls while validation loss rises after the lowest recorded value at step 200.">
+        <article class="work" id="v2x">
+          <img class="preview" loading="lazy" src="assets/images/v2x.svg" width="360" height="224" alt="Two connected vehicles share information about a third vehicle at an intersection.">
           <div class="work-copy">
-            <h3><a href="https://github.com/EthyleneC2H4/transformer-from-scratch-zh">Transformers from Scratch<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
-            <p>A PyTorch course in Chinese. Implement attention from scratch, then train a small language model on Tang poetry and see when it starts to overfit.</p>
+            <h3><a href="https://github.com/EthyleneC2H4/V2X-Cooperative-Perception">V2X cooperative perception<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
+            <p>I contributed inference scripts and dataset setup to the upstream project. My CARLA repository includes experiments on communication delays and positioning errors.</p>
             <div class="links">
-              <a href="https://github.com/EthyleneC2H4/transformer-from-scratch-zh/tree/main/chapters/ch01_vanilla">Chapter 1</a>
-              <a href="https://github.com/EthyleneC2H4/transformer-from-scratch-zh/tree/main/chapters/ch03_mini_gpt">Mini-GPT lab</a>
+              <a href="https://github.com/EthyleneC2H4/V2X-Cooperative-Perception#choose-an-experiment">Experiments</a>
+              <a href="https://github.com/EthyleneC2H4/V2X-Cooperative-Perception/blob/main/docs/guide.md">Setup guide</a>
+              <a href="https://github.com/meng2180/V2X-Cooperative-Perception">Upstream</a>
             </div>
           </div>
         </article>
@@ -186,6 +193,8 @@
         <details class="more">
           <summary>More projects <span aria-hidden="true"></span></summary>
           <ul>
+            <li id="agent-lens"><a href="https://github.com/EthyleneC2H4/agent-lens">AgentLens</a><span>Detect regressions across repeated agent runs in pull requests.</span></li>
+            <li id="codeyx"><a href="https://github.com/EthyleneC2H4/CodeYX">CodeYX</a><span>Review a coding agent’s plan before it changes files or runs commands.</span></li>
             <li><a href="https://github.com/EthyleneC2H4/datasage">DataSage</a><span>Trace each number in an answer back to its calculation.</span></li>
             <li><a href="https://github.com/EthyleneC2H4/a11ypilot">A11yPilot</a><span>Compare how browser agents retain and retrieve earlier observations.</span></li>
             <li><a href="https://github.com/EthyleneC2H4/sqlwhisper">sqlwhisper</a><span>Turn questions into validated read-only SQLite queries.</span></li>
@@ -203,23 +212,21 @@
             <h3><a href="https://github.com/lefttosolve2/open-math-agents">Open Math Agents<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
             <time class="period" datetime="2026-12">Dec 2026</time>
           </div>
-          <p>I contributed three merged pull requests on integer sequences in Lean. One checks four-number windows up to 100,000.</p>
-          <div class="links">
-            <a href="https://github.com/lefttosolve2/open-math-agents/pull/258289">A165660 · Proof</a>
-            <a href="https://github.com/lefttosolve2/open-math-agents/pull/273426">A366724 · Reduction</a>
-            <a href="https://github.com/lefttosolve2/open-math-agents/pull/189418">A258661 · Finite check</a>
-          </div>
+          <ul class="pulls">
+            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/258289">#258289</a><span>Proved the prime-remainder result for A165660 in Lean.</span></li>
+            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/273426">#273426</a><span>Reduced A366724 to three statements about arithmetic progressions.</span></li>
+            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/189418">#189418</a><span>Checked four-number windows for A258661 through 100,000.</span></li>
+          </ul>
         </article>
         <article class="contribution">
           <div class="entry-head">
             <h3><a href="https://github.com/meng2180/V2X-Cooperative-Perception">V2X Cooperative Perception<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
             <time class="period" datetime="2025-06">Jun 2025</time>
           </div>
-          <p>I added two inference scripts for cooperative perception experiments and set up the dataset directories for OPV2V, OPV2V Hetero and V2XSET.</p>
-          <div class="links">
-            <a href="https://github.com/meng2180/V2X-Cooperative-Perception/pull/2">Inference · PR #2</a>
-            <a href="https://github.com/meng2180/V2X-Cooperative-Perception/pull/3">Datasets · PR #3</a>
-          </div>
+          <ul class="pulls">
+            <li><a href="https://github.com/meng2180/V2X-Cooperative-Perception/pull/2">#2</a><span>Added the inference scripts for the first two research questions.</span></li>
+            <li><a href="https://github.com/meng2180/V2X-Cooperative-Perception/pull/3">#3</a><span>Set up dataset directories for OPV2V, OPV2V Hetero and V2XSET.</span></li>
+          </ul>
         </article>
       </section>
     </main>
