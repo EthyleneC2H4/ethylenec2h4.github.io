@@ -64,12 +64,19 @@ h3 a:hover .ext { color: currentColor; }
   top: 0;
   z-index: 2;
 }
-.nav-inner, nav, .brand { display: flex; align-items: center; }
+.nav-inner, nav { display: flex; align-items: center; }
 .nav-inner { justify-content: space-between; min-height: var(--header); gap: 32px; }
-.brand { gap: 10px; font-size: 21px; letter-spacing: -.025em; color: var(--heading); font-weight: 700; }
+.brand {
+  display: inline-block;
+  color: var(--heading);
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-weight: 700;
+  line-height: 44px;
+  letter-spacing: -.025em;
+  white-space: nowrap;
+}
 .brand:hover { text-decoration: none; color: var(--heading); }
-.brand img { flex: none; width: 34px; height: auto; }
-.brand sub { font-size: .69em; line-height: 0; }
+.brand sub { font-size: .68em; line-height: 0; vertical-align: -.25em; }
 nav { gap: clamp(22px, 3vw, 40px); }
 nav a { padding: 12px 0; font-size: 15px; color: var(--ink); font-weight: 510; position: relative; }
 nav a:hover { color: var(--blue); text-decoration: none; }
@@ -240,15 +247,12 @@ footer a:last-child { margin-left: auto; }
   h1 span { padding-left: 0; margin-top: 4px; font-size: 20px; }
   main section + section { margin-top: 36px; }
   .work { grid-template-columns: 160px minmax(0, 1fr); }
-  .brand { font-size: 19px; gap: 8px; }
-  .brand img { width: 30px; }
   nav { gap: 22px; }
   nav a { font-size: 14px; }
 }
 @media (max-width: 580px) {
   .wrap { width: calc(100% - 40px); }
   .nav-inner { gap: 16px; }
-  .brand { font-size: 18px; gap: 6px; }
   nav { flex: 1; justify-content: space-between; gap: 8px; }
   nav a { font-size: 13.5px; }
   .layout { padding-top: 30px; }
@@ -290,14 +294,10 @@ footer a:last-child { margin-left: auto; }
   .more li { grid-template-columns: 1fr; gap: 1px; }
   footer { font-size: 12px; gap: 12px; }
 }
-@media (max-width: 427px) {
-  .brand img { display: none; }
-}
 @media (max-width: 375px) {
   .wrap { width: calc(100% - 32px); }
   .nav-inner { gap: 10px; }
   nav a { font-size: 12px; }
-  .brand { font-size: 16px; }
   .portrait { width: 92px; }
   .profile { gap: 15px; }
   h1 { font-size: 27px; }
@@ -435,7 +435,7 @@ nav a[aria-current]::after { transform: scaleX(1); }
   nav a::after { transition: none; }
 }
 .not-found { max-width: 620px; margin: 18vh auto; padding: 0 25px; }
-.not-found .brand { display: inline-flex; margin-bottom: 30px; }
+.not-found .brand { margin-bottom: 30px; }
 .not-found p { margin: 16px 0; }
 .not-found p a { text-decoration: underline; }
 @media print {
