@@ -200,6 +200,8 @@ main section + section { margin-top: 43px; }
 .contribution > p a:hover, .library section > p a:hover { text-decoration-color: currentColor; }
 .contribution > .links { margin-top: 10px; }
 .contribution .pulls + p { margin-top: 12px; }
+.awards { display: grid; gap: 14px; list-style: none; margin-top: 17px; padding: 0; }
+.awards p { font-size: 15px; line-height: 1.5; margin-top: 2px; }
 .archive .sources { margin: -3px 0 18px; }
 .split-note { border-left: 3px solid #aac6df; margin-top: 24px; padding-left: 18px; }
 .split-note h3 { font-size: 17px; }
