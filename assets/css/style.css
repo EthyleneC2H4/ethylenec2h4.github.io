@@ -309,6 +309,7 @@ footer a:last-child { margin-left: auto; }
 .pulls, .contents ol, .entries { list-style: none; padding: 0; }
 .pulls { display: grid; gap: 9px; margin-top: 12px; font-size: 15px; line-height: 1.55; }
 .pulls li { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 12px; }
+.project-pulls li { grid-template-columns: 140px minmax(0, 1fr); }
 .pulls a { font-variant-numeric: tabular-nums; font-weight: 550; justify-self: start; }
 nav a[aria-current] { color: var(--blue); }
 nav a[aria-current]::after { transform: scaleX(1); }
@@ -388,6 +389,7 @@ nav a[aria-current]::after { transform: scaleX(1); }
 @media (max-width: 580px) {
   .pulls { font-size: 14px; gap: 12px; }
   .pulls li { grid-template-columns: 66px minmax(0, 1fr); gap: 8px; }
+  .project-pulls li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .library .links { gap: 2px 15px; }
   .library .links a + a::before { display: none; }
   .library h1 { font-size: 32px; }

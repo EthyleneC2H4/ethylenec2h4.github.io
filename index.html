@@ -203,6 +203,24 @@
 
       <section id="open-source" aria-labelledby="oss-title">
         <h2 id="oss-title">Open-source contributions</h2>
+        <article class="contribution" id="llm-infra-contributions">
+          <div class="entry-head">
+            <h3>LLM infrastructure</h3>
+            <span class="period">Open as of <time datetime="2026-12-30">Dec 30, 2026</time></span>
+          </div>
+          <ul class="pulls project-pulls" aria-label="Open pull requests">
+            <li><a href="https://github.com/modelscope/evalscope/pull/2785">EvalScope #2785</a><span>Exclude traces without a measurable decode interval from Decode TPS summaries.</span></li>
+            <li><a href="https://github.com/mostlygeek/llama-swap/pull/1578">llama-swap #1578</a><span>Read token counts from usage JSON split across lines in server-sent events.</span></li>
+            <li><a href="https://github.com/LMCache/LMCache/pull/7876">LMCache #7876</a><span>Keep lifecycle state only for sampled L0 cache blocks.</span></li>
+            <li><a href="https://github.com/LMCache/LMCache/pull/7873">LMCache #7873</a><span>Avoid copying all 100,000 keys when replacing a sample in the reuse tracker.</span></li>
+            <li><a href="https://github.com/verl-project/verl/pull/9636">verl #9636</a><span>Reduce retained memory in VeOmni router replay by casting to int64 after Ulysses slicing.</span></li>
+            <li><a href="https://github.com/ggml-org/llama.cpp/pull/36216">llama.cpp #36216</a><span>Track GGUF shard size incrementally when adding tensors.</span></li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3AEthyleneC2H4+-user%3AEthyleneC2H4&amp;type=pullrequests">Upstream pull requests on GitHub</a>
+          </div>
+        </article>
+
         <article class="contribution" id="open-math-contributions">
           <div class="entry-head">
             <h3><a href="https://github.com/lefttosolve2/open-math-agents">Open Math Agents<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
