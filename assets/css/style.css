@@ -110,17 +110,6 @@ nav a:hover::after, nav a:focus-visible::after { transform: scaleX(1); }
   background: #ebc7c1;
 }
 .profile-text { text-align: center; margin-top: 23px; }
-h1 span {
-  display: block;
-  margin: 10px 0 0;
-  padding-left: .14em;
-  font-family: "Songti SC", "Noto Serif CJK SC", "SimSun", var(--serif);
-  letter-spacing: .14em;
-  font-weight: 500;
-  color: #394559;
-  font-size: 22px;
-  line-height: 1.37;
-}
 .handle { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 20px; font-size: 15px; }
 .handle > svg { color: var(--heading); width: 19px; height: 19px; flex: none; }
 .handle a { color: var(--ink); }
@@ -244,7 +233,6 @@ footer a:last-child { margin-left: auto; }
   .profile-text { margin: 0; text-align: left; }
   .handle { justify-content: flex-start; margin-top: 12px; }
   h1 { font-size: 34px; }
-  h1 span { padding-left: 0; margin-top: 4px; font-size: 20px; }
   main section + section { margin-top: 36px; }
   .work { grid-template-columns: 160px minmax(0, 1fr); }
   nav { gap: 22px; }
@@ -259,7 +247,6 @@ footer a:last-child { margin-left: auto; }
   .profile { gap: 21px; }
   .portrait { width: 110px; }
   h1 { font-size: 32px; }
-  h1 span { font-size: 19px; }
   .handle { font-size: 14px; margin-top: 10px; }
   h2 { font-size: 28px; }
   #about p { font-size: 16px; line-height: 1.63; margin-top: 11px; }
