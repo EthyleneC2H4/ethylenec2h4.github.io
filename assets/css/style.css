@@ -311,6 +311,11 @@ footer a:last-child { margin-left: auto; }
 .pulls li { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 12px; }
 .project-pulls li { grid-template-columns: 140px minmax(0, 1fr); }
 .pulls a { font-variant-numeric: tabular-nums; font-weight: 550; justify-self: start; }
+.project-pulls a, .pulls li > span { overflow-wrap: anywhere; }
+.pr-status { color: var(--quiet); font-size: .86em; font-weight: 650; margin-inline-end: .32em; }
+.pr-status[data-state="open"] { color: #24624a; }
+.pr-status[data-state="merged"] { color: #6940a2; }
+.pr-status[data-state="closed"] { color: #9a3d33; }
 nav a[aria-current] { color: var(--blue); }
 nav a[aria-current]::after { transform: scaleX(1); }
 .library { padding-top: 48px; }

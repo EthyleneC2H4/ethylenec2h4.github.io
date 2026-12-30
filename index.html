@@ -115,7 +115,7 @@
             <p>I worked on three integer sequences in Lean 4. The merged contributions include a proof about prime remainders, a reduction and a finite check.</p>
             <div class="links">
               <a href="proofs/#open-math-agents">My three contributions</a>
-              <a href="#open-math-contributions">Merged PRs</a>
+              <a href="#open-math-contributions">Pull requests</a>
             </div>
           </div>
         </article>
@@ -204,18 +204,17 @@
       <section id="open-source" aria-labelledby="oss-title">
         <h2 id="oss-title">Open-source contributions</h2>
         <article class="contribution" id="llm-infra-contributions">
-          <div class="entry-head">
-            <h3>LLM infrastructure</h3>
-            <span class="period">Open as of <time datetime="2026-12-30">Dec 30, 2026</time></span>
-          </div>
-          <ul class="pulls project-pulls" aria-label="Open pull requests">
-            <li><a href="https://github.com/modelscope/evalscope/pull/2785">EvalScope #2785</a><span>Exclude traces without a measurable decode interval from Decode TPS summaries.</span></li>
-            <li><a href="https://github.com/mostlygeek/llama-swap/pull/1578">llama-swap #1578</a><span>Read token counts from usage JSON split across lines in server-sent events.</span></li>
-            <li><a href="https://github.com/LMCache/LMCache/pull/7876">LMCache #7876</a><span>Keep lifecycle state only for sampled L0 cache blocks.</span></li>
-            <li><a href="https://github.com/LMCache/LMCache/pull/7873">LMCache #7873</a><span>Avoid copying all 100,000 keys when replacing a sample in the reuse tracker.</span></li>
-            <li><a href="https://github.com/verl-project/verl/pull/9636">verl #9636</a><span>Reduce retained memory in VeOmni router replay by casting to int64 after Ulysses slicing.</span></li>
-            <li><a href="https://github.com/ggml-org/llama.cpp/pull/36216">llama.cpp #36216</a><span>Track GGUF shard size incrementally when adding tensors.</span></li>
+          <h3>Upstream pull requests</h3>
+          <!-- github-prs:upstream -->
+          <ul class="pulls project-pulls" aria-label="GitHub pull requests">
+            <li><a href="https://github.com/modelscope/evalscope/pull/2785">EvalScope #2785</a><span><span class="pr-status" data-state="open">Open</span> Exclude traces without a measurable decode interval from Decode TPS summaries.</span></li>
+            <li><a href="https://github.com/mostlygeek/llama-swap/pull/1578">llama-swap #1578</a><span><span class="pr-status" data-state="open">Open</span> Read token counts from usage JSON split across lines in server-sent events.</span></li>
+            <li><a href="https://github.com/verl-project/verl/pull/9636">verl #9636</a><span><span class="pr-status" data-state="open">Open</span> Reduce retained memory in VeOmni router replay by casting to int64 after Ulysses slicing.</span></li>
+            <li><a href="https://github.com/ggml-org/llama.cpp/pull/36216">llama.cpp #36216</a><span><span class="pr-status" data-state="open">Open</span> Track GGUF shard size incrementally when adding tensors.</span></li>
+            <li><a href="https://github.com/LMCache/LMCache/pull/7876">LMCache #7876</a><span><span class="pr-status" data-state="open">Open</span> Keep lifecycle state only for sampled L0 cache blocks.</span></li>
+            <li><a href="https://github.com/LMCache/LMCache/pull/7873">LMCache #7873</a><span><span class="pr-status" data-state="open">Open</span> Avoid copying all 100,000 keys when replacing a sample in the reuse tracker.</span></li>
           </ul>
+          <!-- /github-prs:upstream -->
           <div class="links">
             <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3AEthyleneC2H4+-user%3AEthyleneC2H4&amp;type=pullrequests">Upstream pull requests on GitHub</a>
           </div>
@@ -224,13 +223,15 @@
         <article class="contribution" id="open-math-contributions">
           <div class="entry-head">
             <h3><a href="https://github.com/lefttosolve2/open-math-agents">Open Math Agents<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></a></h3>
-            <time class="period" datetime="2026-12">Dec 2026</time>
           </div>
-          <ul class="pulls" aria-label="Merged pull requests">
-            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/258289">#258289</a><span>Proved the conjectured bounds on the ratio in A165660.</span></li>
-            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/273426">#273426</a><span>Reduced A366724 to three statements about arithmetic progressions.</span></li>
-            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/189418">#189418</a><span>Checked four-number windows for A258661 through 100,000.</span></li>
+          <!-- github-prs:open-math -->
+          <ul class="pulls" aria-label="GitHub pull requests">
+            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/192142">#192142</a><span><span class="pr-status" data-state="closed">Closed</span> [batch] Prove oeis-a165660.R1.H1 through 40,000,000</span></li>
+            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/189418">#189418</a><span><span class="pr-status" data-state="merged">Merged</span> Checked four-number windows for A258661 through 100,000.</span></li>
+            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/273426">#273426</a><span><span class="pr-status" data-state="merged">Merged</span> Reduced A366724 to three statements about arithmetic progressions.</span></li>
+            <li><a href="https://github.com/lefttosolve2/open-math-agents/pull/258289">#258289</a><span><span class="pr-status" data-state="merged">Merged</span> Proved the conjectured bounds on the ratio in A165660.</span></li>
           </ul>
+          <!-- /github-prs:open-math -->
           <p>I reported counterexamples to two assumptions in a proposed reduction for A135508 at <a class="keep" href="https://github.com/lefttosolve2/open-math-agents/issues/181059"><i>m</i> = 9</a> and <a class="keep" href="https://github.com/lefttosolve2/open-math-agents/issues/186368"><i>m</i> = 27</a>.</p>
           <div class="links">
             <a href="proofs/#left-to-solve">Left to Solve notes</a>
@@ -267,12 +268,13 @@
         <article class="contribution" id="v2x-contributions">
           <div class="entry-head">
             <h3><a href="https://github.com/meng2180/V2X-Cooperative-Perception">V2X Cooperative <span class="keep">Perception<svg class="ext" aria-hidden="true"><use href="#ext"/></svg></span></a></h3>
-            <time class="period" datetime="2025-06">Jun 2025</time>
           </div>
-          <ul class="pulls">
-            <li><a href="https://github.com/meng2180/V2X-Cooperative-Perception/pull/2">#2</a><span>Added the inference scripts for the first two research questions.</span></li>
-            <li><a href="https://github.com/meng2180/V2X-Cooperative-Perception/pull/3">#3</a><span>Set up dataset directories for OPV2V, OPV2V Hetero and V2XSET.</span></li>
+          <!-- github-prs:v2x -->
+          <ul class="pulls" aria-label="GitHub pull requests">
+            <li><a href="https://github.com/meng2180/V2X-Cooperative-Perception/pull/3">#3</a><span><span class="pr-status" data-state="merged">Merged</span> Set up dataset directories for OPV2V, OPV2V Hetero and V2XSET.</span></li>
+            <li><a href="https://github.com/meng2180/V2X-Cooperative-Perception/pull/2">#2</a><span><span class="pr-status" data-state="merged">Merged</span> Added the inference scripts for the first two research questions.</span></li>
           </ul>
+          <!-- /github-prs:v2x -->
         </article>
       </section>
     </main>

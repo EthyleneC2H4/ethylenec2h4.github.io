@@ -17,13 +17,20 @@ python3 -m http.server 8000 --bind 127.0.0.1
 | Change | File |
 | --- | --- |
 | Introduction, education, project order, contributions and search metadata | [index.html](index.html) |
+| Upstream pull request filter and curated summaries | [scripts/sync_github_prs.py](scripts/sync_github_prs.py) |
 | Lean contributions and bilingual archive entries | [proofs/index.html](proofs/index.html) |
 | Layout, typography, breakpoints and print styles | [assets/css/style.css](assets/css/style.css) |
 | Avatar and project illustrations | [assets/images](assets/images/) |
 | Site mark and university icons | [assets/icons](assets/icons/) |
 | Missing-page message | [404.html](404.html) |
 
-Keep the project anchors stable so direct links still work. When changing a result, update both the SVG and the image description. GitHub Pages publishes the root of `main`. The empty [.nojekyll](.nojekyll) file keeps the site static.
+Keep the project anchors stable so direct links still work. When changing a result, update both the SVG and the image description.
+
+## GitHub contributions and publication
+
+The [Publish site workflow](.github/workflows/publish.yml) refreshes public upstream pull requests and deploys the static site to GitHub Pages. It runs on pushes to `main`, every 30 minutes and on demand from the Actions tab. The workflow uses GitHub’s built-in token to read the public pull requests.
+
+The checked-in homepage contains a snapshot for local previews. To refresh it locally, authenticate the GitHub CLI and run `python3 scripts/sync_github_prs.py index.html`.
 
 ## Proof index
 
@@ -51,4 +58,4 @@ The layout draws inspiration from [Jon Barron’s homepage](https://jonbarron.in
 
 ## 中文维护说明
 
-在 `index.html` 里直接修改简介、学历、项目和贡献。证明索引位于 `proofs/index.html`，条目按来源和验证状态整理。[《从词元到集群》](https://ethylenec2h4.github.io/token-to-cluster/)由 [token-to-cluster](https://github.com/EthyleneC2H4/token-to-cluster) 仓库独立发布。旧版课程入口保留跳转，方便读者继续使用原有书签。项目缩略图放在 `assets/images/`，修改实验数字时请同步更新图片和替代文本。用上面的命令在本地预览，确认手机和桌面排版后推送到 `main` 即可发布。
+在 `index.html` 里直接修改简介、学历、项目和贡献说明。公开上游 PR 由 GitHub Actions 每半小时同步，也会在推送到 `main` 时随网站发布。证明索引位于 `proofs/index.html`，条目按来源和验证状态整理。[《从词元到集群》](https://ethylenec2h4.github.io/token-to-cluster/)由 [token-to-cluster](https://github.com/EthyleneC2H4/token-to-cluster) 仓库独立发布。旧版课程入口保留跳转，方便读者继续使用原有书签。项目缩略图放在 `assets/images/`，修改实验数字时请同步更新图片和替代文本。用上面的命令在本地预览，确认手机和桌面排版后推送到 `main` 即可发布。
