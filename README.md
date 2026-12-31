@@ -54,7 +54,9 @@ When adding a record, keep the distinction between a complete proof, a reduction
 - [BlueCode](https://github.com/EthyleneC2H4/Bluecode/blob/main/packages/eval/retention-results/confirmed-query-only-1.json) — cumulative input tokens in an offline replay.
 - [Transformers from Scratch](https://github.com/EthyleneC2H4/transformer-from-scratch-zh/tree/main/chapters/ch03_mini_gpt) — five recorded training and validation losses.
 
-The layout draws inspiration from [Jon Barron’s homepage](https://jonbarron.info/). The avatar comes from [my GitHub profile](https://github.com/EthyleneC2H4). The university icons come from [NUS](https://www.comp.nus.edu.sg/wp-content/uploads/2023/09/cropped-favicon-192x192.png) and [Nanjing University](https://www.nju.edu.cn/en/images/favicon.png).
+The layout draws inspiration from [Jon Barron’s homepage](https://jonbarron.info/). The avatar comes from [my GitHub profile](https://github.com/EthyleneC2H4). The NUS icon comes from [NUS](https://www.comp.nus.edu.sg/wp-content/uploads/2023/09/cropped-favicon-192x192.png).
+
+The Nanjing University icon uses the university website’s SVG paths and the purple from its published emblem. [Source SVG](https://www.nju.edu.cn/images/footer_logo.svg) · [Official emblem](https://www.nju.edu.cn/ndgk/ndbs/ndxb.htm)
 
 ## 中文维护说明
 
